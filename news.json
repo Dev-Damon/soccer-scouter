@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:00:13Z",
+ "updated": "2026-12-22T06:29:12Z",
  "byTeam": {
   "멕시코": [
    {
@@ -41,16 +41,16 @@
     "date": "2026-08-01"
    },
    {
-    "title": "한국전이 마지막 경기…남아공 25세 국대 숨진채 발견",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTbFZzMW5OS0VPZHRXXzRhdThMa1hJbHZiNFJXMTQwLV8xck5VUno4SmJGVTJOSmVmYmQzZjFaYjIwQWFLZmpET1hRRE4teEo5QmxaYTNqTW42Vks2OENaZFRHT1hJekp0N3dWbTdJWEFlZVAz0gFmQVVfeXFMT0c2TEQ2S2w5ZzJiSFB6VnVnQ3FvSkgzbURLZ1dwaHQ2RFdSaHFOSlpaOXNTdjYyRFNxcWVMYUhTMEFudkxPRmpCaGFrUGdpNFhLaG5JaF9DcU5JNFBPX3BDMTlxWW9n?oc=5",
-    "source": "동아일보",
-    "date": "2026-07-12"
-   },
-   {
     "title": "한국 축구팀, 남아공에 0-1 패배···32강행 '경우의 수' 따진다",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQbDJYN0VYamxUYV8xaVN5WHZrdVIwcVl0dUx5REpkbUdnMDlNUEJXZUlhY1poOWROOE5wVDBRcER5T3FJN3NISnk5M1pWMUJfcjJocFRyWnpGOFVObmM4SGYyU1VLQmw5a0xV?oc=5",
     "source": "문화체육관광부 한국문화원",
     "date": "2026-06-25"
+   },
+   {
+    "title": "한국전이 마지막 경기…남아공 25세 국대 숨진채 발견",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTbFZzMW5OS0VPZHRXXzRhdThMa1hJbHZiNFJXMTQwLV8xck5VUno4SmJGVTJOSmVmYmQzZjFaYjIwQWFLZmpET1hRRE4teEo5QmxaYTNqTW42Vks2OENaZFRHT1hJekp0N3dWbTdJWEFlZVAz0gFmQVVfeXFMT0c2TEQ2S2w5ZzJiSFB6VnVnQ3FvSkgzbURLZ1dwaHQ2RFdSaHFOSlpaOXNTdjYyRFNxcWVMYUhTMEFudkxPRmpCaGFrUGdpNFhLaG5JaF9DcU5JNFBPX3BDMTlxWW9n?oc=5",
+    "source": "동아일보",
+    "date": "2026-07-12"
    },
    {
     "title": "[H.L] 한국-남아공 하이라이트",
@@ -67,15 +67,21 @@
   ],
   "대한민국": [
    {
+    "title": "올해 스포츠 최대 뉴스는 ‘한국 축구 월드컵 조별리그 탈락’… 체육기자 선정",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vYzRiUUpsLUQ5LVZOQmxaX3hOazdBS01qV2VjSTZmVDMxMFNCRHFNNXhrQk8tcmltZzBNZ281NlJWelQ1c0F1TWNzak4za0ZpTFVtWVVBUHRmc2NrLW8ybEgzd0ZwZGRIS3c?oc=5",
+    "source": "천지일보",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "\"클린스만 보고 있나?\"…한국 대표팀 맡자마자 전쟁기념관 달려간 모레노 감독",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xMGV2R2R0a2Q3NUlkMndpc0VHNHl1NzZWS2pJZmpQemNla3QxRUQ3b09KaF9tV1MtcHoxck03cXR2M3dGTHJDUEI4V2xvQzh5OHZUZkFB?oc=5",
+    "source": "네이트",
+    "date": "2026-12-22"
+   },
+   {
     "title": "'왜 우리가 한일전에 목숨 거는지 알겠죠?' 이순신 장군 역사 공부한 모레노 \"대표팀 훈련하기 전 한국을 먼저 이해해야 한다\"",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYcEVhUVM3UXhYc1lhRnRzMjEyZFRiaVNHZWhXY2o5Z2Y0cS02dU1oR1VnZElTdTRSQVJFS2RDUHR5OElneHF0SFI3cDV3Y19qN2hwSA?oc=5",
     "source": "OSEN",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHYTZPRXVTaDJaMXZ3c0lTSmE1TVBsb0Z3WmdsMHNkNmVIRC1jcEVVMVdORWJ5aUdPTnJROEpxdW5uZVNrNUdJQVVZVDFaWnFkbFl6cHZ3?oc=5",
-    "source": "지디넷코리아",
     "date": "2026-12-21"
    },
    {
@@ -85,16 +91,10 @@
     "date": "2026-12-21"
    },
    {
-    "title": "모레노 감독, 전쟁기념관 방문…본격적인 한국 생활 준비",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqVjFEMnBCYmpkNDNELXNteFFrMTVIT0duOE8tMFhpQVZtN3N1V1BnUFEwZkVqelk0RHhLeExXS0trTERlLWNmZThrRFU5RHNOdXpfSDNZbFlybGVtZ0NjYlQyel8?oc=5",
-    "source": "파이트타임즈",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "모레노 축구 대표팀 감독, 전쟁기념관 방문…\"이 나라 이해가 먼저\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqcElzSEp0X0tYaldhNVhFZDVXNGprTlVRSkVmY2gzazlObWdSb0tySjVGdzY5NFQtb0pyWnB1OEdiVklBT2tRWmxsMlBoRjN2Y1U0cHdNREtmcUl1WFZLbtIBeEFVX3lxTE5Ib2hzb3lMRlg0bEtXdlRLNk5lbWJaMEpOQ2dEN1VZbFdzdnZveHM0VFc2MGFSOTlOaU94dWxmQUtPTi1VVlcxd1lpa1JnVmwyU3FzNURNaGpzUUR1bWNuc3dGcG03X1lMSWJMQ0dUb3puRERSYXZhXw?oc=5",
-    "source": "뉴시스",
-    "date": "2026-12-21"
+    "title": "체육기자 선정 올해 톱뉴스는 한국 축구 월드컵 조별리그 탈락",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jaVI4ZHlZZnRPSG0xVHZxVk5xLUxLbUJ1ZHVwTFpVUVVtaWRSOWhaeWJWcThMR19mQ0NLeEF6dFZQc3ZyTXpZVkMyeTd6WmpJZlFLUUFMT0xIWms?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-12-22"
    }
   ],
   "체코": [
@@ -131,10 +131,10 @@
   ],
   "캐나다": [
    {
-    "title": "캐나다 축구 사상 첫 월드컵 8강 도전, 오전 10시 CTV 무료 생중계",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWU1SUVxWVg2cFdXUG5wZHZxRjl0a200dW1NYWgwaGk1RE9EQXgwb2RueE9GMGpINEF5YVVuMVFCQUpYSmFXMHlUSkR1Rnl5M1FaUUNiVldXWDhQOVc2YTZpeF9WWDV5UGg1WDg2dmcyOHFWbHRMazhzWTUwWS1VSGU4UTczSm82YWh5akJkNndGRWVJQ2RNWjZncWI3UQ?oc=5",
+    "title": "캐나다, 월드컵 첫 경기서 보스니아와 1-1 무승부",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckIwWFhyWFB2YXh2SUJSb2NMNnE1QW9KLUZFcmlpQVhvblpLaXJHSlFVLVlpdXdxMlQzVThfSndhYUdFSlNHWjZDLWxOQ2g4TnBoM0h6NHVBZ2xOSERtcjJ5UEpNTWVWRjlUSmZaTk9adEctYUVQeXItWmJmbEZfMkxhcVVraTZnSzFNc2tkU0U4OFZJT2RLMWNERER4TDRzSXNxbl9zWjYtbEFmdWlUZF9KdlJfNFlo?oc=5",
     "source": "밴쿠버 중앙일보",
-    "date": "2026-12-19"
+    "date": "2026-12-22"
    },
    {
     "title": "한국행 불발됐던 마쉬 캐나다 대표팀 감독, 2030년까지 계약연장",
@@ -195,6 +195,12 @@
   ],
   "카타르": [
    {
+    "title": "[오피셜] 韓 대표팀 감독직에도 관심 보였는데…'호날두 스승' 마르티네스, 카타르행 직전 미국이 가로챘다! 맨유로 떠난 포체티노 후임 낙점→2030 월드컵까지 동행",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nVUJaU1FCQl9fVEN0ajlxRFBHeG5EQUdVbC1EeVNoMm1VN2t1MG1OTWo5SVlpamxzemlfTEw5dTNPMXI0bDVJcGlCT1U4aVRDSFR4eXdKQVAxeW1tM3Fmck5XLUZKNmNNRlVlck9Nd0I?oc=5",
+    "source": "SPOTV NEWS",
+    "date": "2026-12-22"
+   },
+   {
     "title": "축구: 대한민국 1-0 카타르 - 친선 경기",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2g4RUFiSWxieXMxYkhlVkJyeUhvRFdnSDdzQm9QbFJ2VnUycXFyZWs3Um1wTm9UajVwUk9BU1dvMHZBaVRrY3dEZ0l3VTVrbGwyemwwdXdGa1VLOTdfTUtMM2lPX2Y1UjFaOUtrRDlSeWYxWGlOTDlVN0ZnWnBkVEl3?oc=5",
     "source": "Olympic Channel",
@@ -217,12 +223,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNMjZSOWJpa0o2M0FtOERjVzNTeDlCRy1KaVVsbDNVWFV2dzRqQW9UWkktejVLMS1CS0stcjM3QkhxemlzVkI0VmdPaUNIVjlSMDBBWTJOWEhNYnVya3ZrTVJpdkk?oc=5",
     "source": "매일일보",
     "date": "2026-11-16"
-   },
-   {
-    "title": "한국 축구대표팀, 오늘 A매치 카타르전…중계 어디서?",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mRW9RRTVBTzhaNVZGd3dJbGI3a0JncjI2M0tKS3EtdjE1SC1YVWpUNUxZTkpEbmNFdUw0RGFsU3cxaXBxdElsbUgyRE9IME9vaGtjYg?oc=5",
-    "source": "이투데이",
-    "date": "2026-11-17"
    }
   ],
   "스위스": [
@@ -251,42 +251,42 @@
     "date": "2026-07-03"
    },
    {
-    "title": "스위스 축구 캡틴 자카, ‘가짜 코로나 백신 증명서’ 대표팀 제외",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnlhNUk5V0FmYnYtQTZMQUxhc3BGdk9NUFVudmZyWEs5bXZydVN6cV9qMVdtdUNmR2dINHV0V1JoN2NWMzlTUmY5YmRyZElCdmdSNGRqeDBFcFpSNlVjRjcxX2E0d1pNUnBOcVVXb2tYTDFzOFlCUVQwbGZzOU1pRlVSUVhyNnhE?oc=5",
-    "source": "서울신문",
-    "date": "2026-09-22"
+    "title": "스위스까지 유럽만 6개국, 북중미 월드컵 8강 대진 확정",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83ZDBSV0g0YmFqdkNXeGRiRFVVZEdQRTluQW9sdXdfYWpCUkJKaHFWOVFTY2hWZ1hROUNMa1BGNGloTm9yVzd6bE1MMk9iSGowTGI5YXdBdncxbWNNdFBpbUdhVlN5al9VeHptQ1Rn?oc=5",
+    "source": "아시아투데이",
+    "date": "2026-07-08"
    }
   ],
   "브라질": [
    {
-    "title": "한국 축구는 사우디에 2-3…일본은 브라질에 3-2",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tVzVXYkJsVm1nWGdWRVFqbzlNd01zdE5VOGdra2RiNW1sTnNWLTZxaERnMHV1Y09FWEFYMXNZLW9zcmQyY0FkS2NlcGpZcjFKREd4WmlGb1FPdXPSAWBBVV95cUxPQ3RNTXFKX3k1NlFRU29IUE1nU2tTM3Q2T3hwS1RpeTNuSm53ajNtNEhwU2Rrdmo5QkdtUjZSWWR2eXc5OWtWRjBiRFJrMWJobUdxNmwxdnpLMGFIZ3NqYjU?oc=5",
+    "title": "MLS 이적설 돌던 네이마르, 산투스와 2027년까지 동행",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15QUhTdDFjNzB3OEVPVEZLdTh6SXo5OHNfVGU4Q2JRTjJvcENTWWk2aDY4b2lHWmZ0MUdNNm8yU3I1VTJpUURqZ3RsazR0VnJSMWdwY09iUWN6VFU?oc=5",
     "source": "연합뉴스",
-    "date": "2026-11-14"
+    "date": "2026-12-22"
    },
    {
-    "title": "일본에 두 번이나 2-3 패배하더니…끝내 브라질 대표팀 떠나나, 명장 안첼로티 ‘깜짝 사임 검토’",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6ZGF5YVh1SUw3Vkx6VVlMMTg5TFhtUDE1Wk1yeEY0WTliQXN0S2VaV3FXU2Y4QWQyTmZBVDAwVUtmeERNaE1FamVuY2RoRkRNOUJNTmRIRXVON0ZQY0dvSjBXOXctdG1mUVIxNXYxaEZBQQ?oc=5",
-    "source": "포포투",
-    "date": "2026-12-19"
+    "title": "[오피셜] ‘11살부터 이어온 인연’… 네이마르, 친정팀 산투스와 2027년까지 재계약… 대표팀 은퇴 후에도 현역 생활 이어간다",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ac19USEN0UTdXRjdMQjllV0JwSEtpNjV4bFp6WDgyckFiajBEVzZFbERBUWJGRnFqWFJHZ2I0SUN1TG0tSHA1aGRnUWh0X2xZQ2RSd05lb2stcUlXQmtQWUFVMFZ6YlFDSWQ4djRB?oc=5",
+    "source": "베스트일레븐",
+    "date": "2026-12-22"
    },
    {
-    "title": "대통령보다 더 큰 압박을 받는 브라질 축구대표팀 감독",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iYlBCY082ZGZlR3B4TGZBbmNydVBNWGx3Z3ZXVUJCaGw5TkM0TkxyRHRZM0J6SWtSVDVicU1QLUFYR0JxSUczNkJENFFvSGRKZ1ZjNjMzT3JQZ9IBX0FVX3lxTE5pYVVfd04waS1pVGhMZW96VGp2SVJXSGhTUmVxZ19uQ1NQVmQ1eUh1UlJTVDRSSXplUmJJRWNsTGZUT2FZLU5zeXRPRjNOaWlkY1UxMTFFenhRRHpodmFV?oc=5",
-    "source": "경향신문",
-    "date": "2026-06-15"
+    "title": "'MLS 이적설' 네이마르, 친정팀 산투스와 1년 연장 계약",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLTdpb2s5ckZydURzaXBqX1BoV21ycHRlWWlkakExRUNCdUhYOWc0aEt0dlNDelU5Wm90RUZOME9xNzBlcEQ3UndwNVVfLU5hQWdZOWxPUVpIUUlpY1NCSDFBV3J1YzUzQW1mM1ctQkNINlVtZ19yZlVxZzYwbndBZXVBV3ZlVnhJSnNtdmU3RQ?oc=5",
+    "source": "mnews.sbs.co.kr",
+    "date": "2026-12-22"
    },
    {
-    "title": "''홍명보호 5-0 대파' 브라질 대표팀 최악의 소식! 대형 악재 터졌다…\"부당 대우 받고 있다\" 안첼로티 감독, 2030 월드컵 포기하고 계약해지 검토",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KejVCSHpOSVdwaVJzOGFUTDJtNlB0dF9KeVVpYU9PQm5fbzA0OXJXUzA1YVE4MjZJTDVqMFNKSm1QQXNxRndidHpNTTZ1V2hGcXNGTQ?oc=5",
-    "source": "엑스포츠뉴스",
-    "date": "2026-12-21"
+    "title": "네이마르, 산투스와 1년 더 동행 '남미 클럽 챔피언 노린다'",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BeVY5QklpbWx0c2czaTMzNGdaM1RaNXlsaVBsTmJoSTdtU2RQRWFlWUZIWXF4Ml8yWlRLMXdvSkhzYS1jMkNkNjNXZDRuZkxJb013U2JkOUpDMFU?oc=5",
+    "source": "일간스포츠",
+    "date": "2026-12-22"
    },
    {
-    "title": "한국 축구, FIFA 랭킹 30위…브라질 잡은 일본은 17위",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZV3ZVanRMTkkzWnptRkZKeW1GeDFuWjQ4UFdnU01iYl9aUXhFcUZQVXJabTZaYU1XNnBWUnQxaDdRSF9VbmxZdnVhTzFuRVhIQk1MNHc2XzJBOXFITXlkSi1FalZkcWZ3Y0M4cUhYRDhVZndv0gFmQVVfeXFMTWUzdEFURjZzSlhnNkMwZTJwV0lwUXI1bXdmdVJLVDdxVXdoWnBqMC1OMWwwLXJET0FTdTMwMlFMQUw0SU53T1BWcWdmaEJWOVlid0hTODVfOTc1OW1HVnphaHBDU2hR?oc=5",
-    "source": "동아일보",
-    "date": "2026-11-19"
+    "title": "이적설 돌던 네이마르, 산투스와 1년 더 동행…내년 12월까지 함께 한다",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15TUJma1MyQVFfdzlPdExzMGZaUmE1VTRsdzdOOHRnT0RmVXNUS24tcGt6dXZnRlRnV2FRYmIxd2FNRG5KRlFiMkVXTFFZalUxSUVES19fa1hoLVVBNWfSAWNBVV95cUxNUGFkNjJVRFpZbTd2UnNQaDNtd0JtelFXZlRmZmFHWmI1NXlwd2g4Z3dfaXN1dk8zQTdCRTBIcHhpMnV0bG83aHpxazRBS1g1OTlaOXZrSGJHSG05YjdOdWJEeXM?oc=5",
+    "source": "스포츠경향",
+    "date": "2026-12-22"
    }
   ],
   "모로코": [
@@ -323,34 +323,34 @@
   ],
   "아이티": [
    {
-    "title": "[줌인] 갱단의 나라 아이티, 어떻게 52년 만에 월드컵에 돌아왔나",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT1RxWGNoZjdyRkV3bFZ3dkoxUG1hUkxVRzdrV2I4d3E3NFVHck9RLURDaXVYUU9GcEFkNG16TkgxdmhfWWotbFhqcVhGT3ltSG0yWEtUMkVuNmhORkpHaGp1cWVKSHF2REwwWkRiZkpHODkyV3FRaFNhdnlfN3RhRXpCMWltVVRGRE1lSkRrenI3QU1QeDMtMWhmM2l6Z9IBsgFBVV95cUxPOWMwbklVNEhwZ1lLSEtTcHVPX1dhdHVMdENwUnZRWG82MkdTcmFyc3lydGpTRHNoOXdYMl9DQ0ZaVDVHdDI3cEpPRlE1SlBiSVZkY1VDTHRvaGVUZU45YnJnNDZHX2Z5Z0lUTmZCYWg3cDlnZkJzQnh4cHVscXFPUS1kZjVQcm52Z0loS3p6Qy0tUFZsSGZnRXhsd3A1RDIwLVhFdGZ1WFcxWlpVM1NZRGpR?oc=5",
-    "source": "Chosunbiz",
-    "date": "2026-06-04"
-   },
-   {
-    "title": "아이티 축구대표팀 유일 국내파, 미국 비자 받고 '지각 합류'",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmNoYmlIaG9XWGtTV0pxb0laZnlFaVp1WGgyNWdVVGFLdWQ3QUFkRzVOa09pLVE1SDI5RkxIWHZfTjYxNnhxTXRvWmlaVWhYSFRIM1NFcWNPNk3SAWBBVV95cUxPM1g0d1d2ZEZUTzYyVGoyYTZMMV9TOExCQnBPZ0pKbTI2MWNRYmhSTC12ekxRVDBfT21OQUxHSFVUTnhLMl9hNW5vMkpxSkY2X2oyS05wdEJiUWdpbmpEdXM?oc=5",
+    "title": "포체티노 고별전서 풀리식 바이시클킥…미국, 아이티 2-0 제압",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0SENXb0RzRl9obGs5TjRXS3dKT0lSbUFjcExGUVRrTnh5dHdNUnpHSUxOVkZ0cjBDNk5YT19BYkExMXJTRzlpQXNQNnlFX2s2R3psUFQyN0JXdFXSAWBBVV95cUxOaExVQmRFMjh2Z3lwZXJCZGp2aVd1WW01VkI2QVdocXEtMlY4SEtVTXdGRHkxRjMwd1dWX1J1cUtUWHBONGVVQ05hRUk2R241S25IWmd1LWNMRDMzZzdvN3A?oc=5",
     "source": "연합뉴스",
-    "date": "2026-06-03"
+    "date": "2026-11-18"
    },
    {
-    "title": "[북중미 프리뷰XC조] 너를 잡아야 내가 산다…아이티 vs 스코틀랜드, 승점 3점을 둘러싼 ‘치열한 혈투’",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JUzR3MnZnREt6NDRlM3g0dUxaTzdVM2tETkZkeEdUWEEwcmJsQ3NxNEN1V2REU1ZVMzBjU1RNQUFhWWU1M3hzUmhEbjAyTVliMnFxUXNBempMc3ZPSkHSAWNBVV95cUxNazhCX3pCYVpNS01kYTlTbDlBcXZEdk9tb1dkUUdla3NSRlpEZ3U0RF9ueXd5X1Nmb240MWtFRE1mc1RkMXdGc0h0Slk1c1lWTU1YanVGN3hYUDhNRU1rd1lCTW8?oc=5",
+    "title": "“마지막까지 미국을 위해”…포체티노, 이별 앞두고 6골 대승",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCNnc2dlRDU2psbFBfMHZvdHR0eHdaYnh1TC02MTZBdHVEUDlGWERGRXVsUWs2OWY1TUNlRXpnaDljbjk1c2N1RUpjWGtDd2paekQtNkxrdDgwWkxyRkHSAWNBVV95cUxObjBGLUJjWkVsZDFDU0ZWYUZFUmNzQ0pEMkFua1gxMEZGVWFick9yOFE4ZG9sZWpxRGxsdmJ2UXlIRmFoaWoyejVJVC1UVW5MQlRpWnhScnJMM3gySzdURFFuUVU?oc=5",
     "source": "스포츠경향",
-    "date": "2026-06-14"
+    "date": "2026-11-15"
    },
    {
-    "title": "브라질, 아이티 3:0 완파‥미국 32강 확정",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WbG1RNzlXYTc2QmxwT2tUTzhxREhYVW5FcjJ1QnlHcThid2ZQMXJ4MUM5cXp4cG50YUJhaVNoYWU3ZkVidW5EajNySXV5dEVueFBWTWVuMjlzaDVBRlhfWW9GdFpPQndFSFMyVmgtQmNQb0pabWotadIBeEFVX3lxTE9MY3VXZk1CSUhiY29NcmtlTUhZQ01YeWVNSFUzWDJDWmVOMUxkVU9DYUVxdmQ2eUFZYThmLVA5eFNKT1JwT29nc3hlaVg4NndLRHpPZElMNHRpWGRoWjBNalhIcy12UUtGX0ZoWENTdUFUczlGVzd2eQ?oc=5",
-    "source": "MBC 뉴스",
-    "date": "2026-06-20"
+    "title": "맨체스터 유나이티드 소리 질러! 미국 아이티에 6-0 대승, 포체티노 감독 \"선수들의 태도 자랑스럽다\"...'부주장' 풀리식 \"그의 유산은 팀에 남을 것\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fem85OE1XTUt5Q3g4d1pKM3NCc3d2MG1SM2tLUmZxOGhiUzU0a0NGUHl6OC0wX2FkQjl2VUZ0Ti1LOFpJZTlDUmxrT0t2cEd3TU5wNUdhZENoLXo0VnJpYg?oc=5",
+    "source": "마이데일리",
+    "date": "2026-11-16"
    },
    {
-    "title": "'총성 속에도 축구는 멈추지 않았다'...52년 만에 돌아온 아이티의 월드컵",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWxzUGJBY0h1OFJFT1RYb2JEZHk5MzJkZ0gxbGxvVWNEZ0dHRHJJNENlWnB0QU9kNnNiTEtZRURfNk5PcW1xRVQ5Qi1jUFdJT01zZVp3N1JhS29TVWlpR05OQ1N4VkstbXJUby1sMF9XejMzWTBXQUNFcmVHNG95bw?oc=5",
-    "source": "edaily.co.kr",
-    "date": "2026-06-14"
+    "title": "'맨유 팬들, 일단 웃으세요' 포체티노, 떠나기 직전 6-0 대폭발…美 대표팀 고별 무대서 압도적 화력 과시",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTk5sSVFjMmxLcmRSU2M0WFlZNFphWGV0SnNrVnZjLVZOSWg1T2pqX2ZjYWJIbkcyVW1LV3o1cnNCVXZ1clZkYlFvMko3S1lCZDBvcFNqNEROYThkYjNfMmtYTndJZ3ZwS3dTZlFfYUxJTi0tb2QtS0ZaQ1ludFJlTUlmblh5T1VzQTVn?oc=5",
+    "source": "조선일보",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "“히스파니올라는 아이티다!” 아이티 공격수 한마디에 도미니카공화국이 ‘발칵’…“아이티, 앞으로 도미니카공화국서 ...",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OeW03bzk3TlZGYjVObUpGcVh4czB4WkNzU25nMEhJVld2cnpZWnpWZ09KUjM0Q19qclBEWC1YbEZWLXp6ODNJdlJYVkNDbmE4X1l2d19DVUtBVmtRTnfSAWNBVV95cUxQU25KU2NWclM0di1Dd202N2xLZFBEb0dzajNfSkRBVF9UX01WTnliWFRsRUN2eE1EUzVEeTQ4b0NuRnR4M05SNEF5V05NLTlSSXdPSGpBelJuMEJBams0RzBNTHM?oc=5",
+    "source": "스포츠경향",
+    "date": "2026-10-06"
    }
   ],
   "스코틀랜드": [
@@ -387,9 +387,9 @@
   ],
   "미국": [
    {
-    "title": "미국 축구, 새 수장에 마르티네즈 선임…2030년 월드컵까지 맡긴다",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FWUM4Nk5xVy1FX05STGU2NHc1XzNaanVzN1l3YUZyRjJYbzRfXy16SDFLdWl1VWVPcjZCUmdybTE5SU1SaWhaUHE5UHQ1YmREQlhobmtuLXFHSDMwTnBnbmRKa1ZoNHF6WHNFUnZTbUlIQUQwNWFiUFl0VdIBf0FVX3lxTFBxVWxWcW5ONEdiZ3VwN2tzT2xQeGZxT0U4NVZlbGtjbWxPTk03TDRpTlI0TjNKMVV0UU9YNGJsa3VHRnQ0dXVRU1k0X2VQWjczeHpodGFPeGUtQUEwbDZJd2hOQmlPUkl5N00wNVhGOHZ3b3piN2poNzdKdjNoZkE?oc=5",
-    "source": "데일리스포츠한국",
+    "title": "마르티네스 전 포르투갈 감독, 미국 축구대표팀 새 사령탑으로",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LRVpwNEdPRm9keS1Wc3BDSVJNZWhEMy1iUWZqNm1hMWRnN01VelRTNmJ4cGUzT1YtMGJuWm9DcjFXTXRfQUlRVlVKVDZCSkNCaG1QRi1Ea2VTb0M4dnZKdDZBUkl5SFlHZ2p5ZmhUMndHYUh00gFmQVVfeXFMTXBiTmUtWXJkNG43cHlPZG11anlYYXhVSU9BUzZlakdFUVMzUURZV1p3ZVU5N1FuRFNMYjZEQUFmR2l5Y2lNMFZZRFJ2T3phWlFzN0cwYjAyVkt0cHItMFlZa0o4TEl3?oc=5",
+    "source": "동아일보",
     "date": "2026-12-22"
    },
    {
@@ -400,20 +400,20 @@
    },
    {
     "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96V2V1dlVWS3lqcW4ybk84bmFyWG5mbU10c09KVXQxbWFheUFzb0tBdVRSM19tMkZYQzlzeW0xUFpsLUJVMGJ4MWo4VVZKN25IOVRFMjJJZGtYZVc1Z3JletIBYEFVX3lxTE96V2V1dlVWS3lqcW4ybk84bmFyWG5mbU10c09KVXQxbWFheUFzb0tBdVRSM19tMkZYQzlzeW0xUFpsLUJVMGJ4MWo4VVZKN25IOVRFMjJJZGtYZVc1Z3Jleg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45Z0ZIeEdpUUxzajN6UUdSb0FvRVRScjhrbWpxamFyNFE4dmFZeE51c1dKN0ZDRlVzSFk5VXVoMDUyNl9pUHJDekVwYnR1c2dPMGt2Z1hsUEphUFpSX3N2T1VFMDd5dw?oc=5",
+    "source": "KBS 뉴스",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUnRVNm1iSXZ2QXNkUDZvaEtWSmlQbmNtYzV6ZUxzRDlxWC0zbzA1RGs5cWh4Z1NZWm5uT3pBamkxeURuajVGQXRKRDZaZTF1Zjg0XzZ5YURUbVHSAWBBVV95cUxPeldldXZVVkt5anFuMm5POG5hclhuZm1NdHNPSlV0MW1hYXlBc29LQXVUUjNfbTJGWEM5c3ltMVBabC1CVTBieDFqOFVWSjduSDlURTIySWRrWGVXNWdyZXo?oc=5",
     "source": "연합뉴스",
     "date": "2026-12-22"
    },
    {
-    "title": "전 포르투갈 사령탑 마르티네스, 미국 축구대표팀 감독 선임…2030년 월드컵까지 지휘",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUU0tXWTR5X21ELW42NXdEMm16aFpxcFJFYTF1Wml6T3pDTkdqSnlMNVM2STBFZU1xSTJzSTFWNkFCOWxlams0M3BFcFVuWDhDOHJBUUNWUmpVTVhfSWZfLThqWDVTZElOWVR4ZF94N0hIZw?oc=5",
-    "source": "톱스타뉴스",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "명장 로베르토 마르티네스, 美 축구 대표팀 지휘봉 잡는다",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EdEF2ZE1mUzI4a1h4RVR0REZLdlY0TnZlOFZSckZDVGM3bnBKd1NkQTBIQTJrVUdvUVhtWlpKT1VDRmI1MTY1UEhaVzRhQWpRUnc4WXFaWml5YnJDdmIxc2w4N0dRTmJrM1hUVGR3?oc=5",
-    "source": "아시아투데이",
+    "title": "포체티노 후임으로 마르티네스 낙점…미국 축구대표팀 지휘",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EbHlXaExic0JEaUFzOWloVzlEX0NocURfcTljSFNtRjdITUhCaG45YXNLYmdIMHJ2cHI3Y1hOWTdBTml0SHE0SmR3dG8zNUtqanZNTjFLbU9SVkFnUnFZenhIYUVfR1k?oc=5",
+    "source": "연합뉴스TV",
     "date": "2026-12-22"
    }
   ],
@@ -579,10 +579,10 @@
   ],
   "코트디부아르": [
    {
-    "title": "한국 감독 후보였던 르나르, 코트디부아르 대표팀 사령탑 복귀",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ieDRFZ2stSlV1WDJQbUlJaFlpV2VfR1hzVDRhZ3N6MERhSVE3TXdPR18ybEtHdGFIdG13akhCbXRBRFhDTWZHNG0tb1loVzhWYnhwQ2lKanNFaFnSAWBBVV95cUxNa09HdzNkdDV2MGJYSnZydF9vcGJiNlNwNG5vYWZrMGdNZGdmQ1pxeXVCQ252Z0NvMFRhVGw3TDNqTndPZC1VT3BtX1NOT1B1MTdSZ3pEV2VwdzJObTFPNUQ?oc=5",
+    "title": "프랑스, 한국 잡은 코트디부아르에 역전패…세계 1·2위 '망신'",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VR0RLSmhDV1dkZC00YWJjMkEtV3lGaVVOZU9iN1ZXSDVPT2pBUGVBVUFXQTJRcmdTeFRsWjYwNEFtY05SdWRlVUs4VkdqM2F3bE5IalVNQXRMbUnSAWBBVV95cUxOb05xLS11dlJhWjdlYXU4SlVkTWgybjVrUHN1VmtCV3hrVnJEZWcyVFJ6SXRpSUlycXIxX3FEU3ZoSzQ4ZG9peVJ6cm9PM0dqenJzVkZqaWJIdnJGRkJqbi0?oc=5",
     "source": "연합뉴스",
-    "date": "2026-08-05"
+    "date": "2026-06-05"
    },
    {
     "title": "세계 1위 佛, 코트디부아르에 1-2 역전패",
@@ -661,25 +661,19 @@
     "date": "2026-08-13"
    },
    {
+    "title": "[분석] 48년 만에 외국인 감독…네덜란드는 왜 사비를 택했나",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RcHd5Mmpia1Z1MnpSSU5kdFdyNERfNk9lemcxbEtLSkNmRHo2RXRqMjhUelE4SUJYNzlVeUVrcmxkWkQ1MXc?oc=5",
+    "source": "Daum",
+    "date": "2026-08-12"
+   },
+   {
     "title": "‘바르사 전설’ 사비, 네덜란드 축구대표팀 새 사령탑 선임",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44alRGaTNlX1M0b01tdHc4NFlsZE1ENUZaalJvYmZnaUdkemlYVEU3Y3o2QTFvSWNGXzZCT2NmRllkcUU4eVBSaEtoRXVsZ29yWVVPLQ?oc=5",
     "source": "이투데이",
     "date": "2026-08-13"
-   },
-   {
-    "title": "한국행 거절하더니 \"난 네덜란드 축구의 아들\"... 사비, 슬롯도 제치고 첫 대표팀 '48년 만의 외인 감독'",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02M2VWeVVWUXoyZ2QteGFjNXcyTVJWVy1rVjlZNTRKcjdDN0lqNWxfOUxGUWJKSjRMaEg0Z0xzcExnZUJRd2xZSEI1OTFGZlVLOUFxaEQyaGtyYVozcVN4Z1Jic0c3MVF1TnfSAW9BVV95cUxOS0VPaDBFZVZhdHJkX2I5cnRqcXIwY3FaT0otalFMYnA0Mmg2SUdVVVh5VWg4S2xnck5ITEFLOVVVU19SVUVUS0ktU2hSaVJhYjVlMjFQa1VhQUtJRG1qUU9jaHZtdkJCSE0zWTdmSU0?oc=5",
-    "source": "머니투데이",
-    "date": "2026-08-13"
    }
   ],
   "일본": [
-   {
-    "title": "일본축구대표팀 이끈 모리야스, 영국 2부 팀 감독 후보로도 거론",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Td2YzUDF0SGcyMzhQWVUzcU9sb2FJV1VtLThlWThucVROUDVteFI5U184dkZrX3dZakVveGdmODFiZ3VybVlvRDlUOExJNm5MdndQdFZ0Qm5ZYkXSAWBBVV95cUxNY05UT0NMTTZzUlk5N2RTX3ZxX2JENkZTSkQxN1dUVDNyWFF6SHFZY0FZWlV5UjFiWXo2NmZDMVpsYnlJcS1fSWNRSFJxd0c2THQ0VS1YR0J5TS1TMHh4TVg?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-12-16"
-   },
    {
     "title": "일본 축구대표팀 前 주장 요시다, 17년 만에 J리그 복귀",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WSW13dzFGVFlzYllEcVhVdVh0OEFEN3gycUppdE5iUllhbkJ6Q0lZSDlvdzFJTWVCS21pZ1BxTlNlRDVnQ0lzT2FkbmdqNGpjMkhocjZkbGNpVXV1?oc=5",
@@ -687,22 +681,28 @@
     "date": "2026-12-19"
    },
    {
-    "title": "[오피셜] 한국 국가대표팀 울리고 ‘아시아 최강’ 등극했던 일본 ‘A매치 93경기’ 베테랑 수비수, 43세 나이로 현역 은퇴",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxREVBaUxwVXpVZHhJemFEQXk5MEZWc2RPMTN2RWhMblNMcWU4dWR3akxUWEFaNjNiVllLOW1VVU0tS2U0MEJIVFJ2SDNRMWJBZTdkUWw0SjlhenZUT2lIUnNidEFHU2ZTdkNlb3BFaXg0Zw?oc=5",
-    "source": "포포투",
-    "date": "2026-12-21"
+    "title": "일본축구대표팀 이끈 모리야스, 영국 2부 팀 감독 후보로도 거론",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Td2YzUDF0SGcyMzhQWVUzcU9sb2FJV1VtLThlWThucVROUDVteFI5U184dkZrX3dZakVveGdmODFiZ3VybVlvRDlUOExJNm5MdndQdFZ0Qm5ZYkXSAWBBVV95cUxNY05UT0NMTTZzUlk5N2RTX3ZxX2JENkZTSkQxN1dUVDNyWFF6SHFZY0FZWlV5UjFiWXo2NmZDMVpsYnlJcS1fSWNRSFJxd0c2THQ0VS1YR0J5TS1TMHh4TVg?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "'정성룡 옛 동료' 日 축구 레전드 은퇴에 일본까지 날아왔다…프랑스 국대 출신 골잡이의 뭉클한 고백 \"우정과 존경, 감사하는 마음에는 국경이 없다\"",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nbmVqMnp4Y0xSR3V6Ty11bzI3ajRSd3h2bWx6bTVXX1BNRmJsc1h0OW50WVZXN19KSGxLSnFubHI0cnNGdkUtWFJnSGxDSVIteDI5cmxfUXF2OWRVVmZxTDdMTzRVUWVPeXFBX1pqalk?oc=5",
+    "source": "SPOTV NEWS",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "JTBC ‘성접대 의혹’ 보도에…일본축구협회, 심판 4명 조사",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZHBsSFJWLWtqSTd2YlQwZW5xNE1uaDBqT0IxMlN5TGlxZUM3cjM5M3otaVdxT19HUHdYbTNTX0J2cUVSSC01ZWdiRFlCYmw1RnZibThsbkc1ZThpdVNla2luZkdwQ05PdWQweGdRbU4xcGhHV1pj?oc=5",
+    "source": "JTBC",
+    "date": "2026-12-22"
    },
    {
     "title": "일본 축구대표팀 주장, J리그 '깜짝' 복귀→파격 발언…\"강등되면 은퇴\"",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMQ0dxc1lxNW5HLU5CVGUxRnpYYzZjN1lTUy1mYUZFWmZTdTJyd1JfaC1JanA3MFpQOEFBakxMOGszUjhMcXY5UUhIUGhtcFV6Ry1IZWRsRmRtWjA?oc=5",
     "source": "일간스포츠",
     "date": "2026-12-19"
-   },
-   {
-    "title": "U-18 축구대표팀 김정수호, 일본 3-1 제압…내년 3월 아시안컵 거쳐 9월 월드컵 향한 준비 순항",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VUHd4VW1RcEc2el9FUFM5bHRDbHA2NUxLUzVsVmkzcjFDTVRCUjRRb1VHMk1UZG1JVjBBOHIxUzF5ZEN2aW5QaHVlbHVWeVczR0xMUVpzb2tTMEdoZ2RIQkYzTUFQQmRSOTJTcEFGYlZtQQ?oc=5",
-    "source": "스포츠동아",
-    "date": "2026-12-18"
    }
   ],
   "스웨덴": [
@@ -771,6 +771,18 @@
   ],
   "벨기에": [
    {
+    "title": "마르티네스 전 포르투갈 감독, 미국 축구대표팀 새 사령탑으로",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LRVpwNEdPRm9keS1Wc3BDSVJNZWhEMy1iUWZqNm1hMWRnN01VelRTNmJ4cGUzT1YtMGJuWm9DcjFXTXRfQUlRVlVKVDZCSkNCaG1QRi1Ea2VTb0M4dnZKdDZBUkl5SFlHZ2p5ZmhUMndHYUh00gFmQVVfeXFMTXBiTmUtWXJkNG43cHlPZG11anlYYXhVSU9BUzZlakdFUVMzUURZV1p3ZVU5N1FuRFNMYjZEQUFmR2l5Y2lNMFZZRFJ2T3phWlFzN0cwYjAyVkt0cHItMFlZa0o4TEl3?oc=5",
+    "source": "동아일보",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "미국 축구대표팀, 마르티네스 감독 선임⋯2030 월드컵까지 지휘",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44d21pUklpMnNUb0tTU0h5UEZELVdRUHNGdzBEMElGUFVqb2JhbGZOZ2dwNU5RSnp0dElHU2pScFF6RVdFeE5Zbl9ZcG5rZVQ0cDRBSA?oc=5",
+    "source": "이투데이",
+    "date": "2026-12-22"
+   },
+   {
     "title": "벨기에·포르투갈 사령탑 거친 마르티네스, 미국 축구 지휘봉…2030년 월드컵까지",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idWN6YlZyenZfOFkzXzUxTnlaQmVvNWI3bXZObUYyU0hxQ1JER3lvUm1aZkI1NURjZXdTclZTdzFnVDlzWkhtZUdMSkNzYlpkQ0xtYTRjWHJBakt1VGfSAWNBVV95cUxPZUFTZkI0d1VvdENjZmVoeVBhb2dva3lndHdOSVd4MHZEeVg4NmxFNWVaYnFxckxDZWN3dGJfODlHSjNUZ0xhaFZMZ1h3YUlFY295S0U1ZjNUcV9qZFMxNVl6MkE?oc=5",
     "source": "스포츠경향",
@@ -783,21 +795,9 @@
     "date": "2026-12-22"
    },
    {
-    "title": "[오피셜] 맨유로 떠난 포체티노 후임은 ‘호날두 스승’… 美 대표팀, 벨기에 WC 3위·포르투갈 네이션스리그 우승 이끈 마르티네스 감독 선임→ 2030 월드컵까지",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qZTkwdFdVQTdJME1wbExERGZBZDE5QmpacHVfa21aN2R1UmpIdy1sY3loRGhCWXRJdzNjdl82S212cXhBUmdpRHdIVXVkWFIwYURlTHNtMFdEbWQxZEpyTndHNTNPdkFmb1NoMHN3?oc=5",
-    "source": "베스트일레븐",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "[공식발표] '맨유행' 포체티노 떠난 미국, 한 달 만에 후임 찾았다 '호날두와 유럽 제패' 마르티네스 선임...2030 월드컵까지",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01TVBoaTJzbEg2Z1dxa0V6enJ1YmFnY1pNU2tkN003VHBZOUEtQW43Nk1pc2t1NVBJa0FicWVpZjdvVmlPUjlwSktvWHV4Vk00NUZWbzBsYnQzeU9yOW1FbWVjdFY2RkJLOXfSAW9BVV95cUxPY1VwQVQ5dzhRdmRwT3RGcHZweUZNd21hYmcwXzY5ZzRMalFSM2oxTXBmYVF1S3ROQkN5QmMyamNWUzdsUGFZd29ua0FOazYyejNMLW9YdTJSNUNUc0g4aEdCN012VHJVNnNhR1NtTmc?oc=5",
-    "source": "머니투데이",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "‘포체티노 후임’ 마르티네스, 미국 대표팀 43대 감독 공식 선임",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90SE8zbldVaGlxel9rd3JkY3dRMUJMdWJ3aW1hdHVYMjEwc2toS1NIeHE3dHlDamlwRE95ekZ2M2xJTXl1LXNnT1pxeGowRi12UTlBenRCZGRKVHlPeFhMWkhRR0JvYkk?oc=5",
-    "source": "제민일보",
+    "title": "포체티노 후임으로 마르티네스 낙점…미국 축구대표팀 지휘",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EbHlXaExic0JEaUFzOWloVzlEX0NocURfcTljSFNtRjdITUhCaG45YXNLYmdIMHJ2cHI3Y1hOWTdBTml0SHE0SmR3dG8zNUtqanZNTjFLbU9SVkFnUnFZenhIYUVfR1k?oc=5",
+    "source": "연합뉴스TV",
     "date": "2026-12-22"
    }
   ],
@@ -835,34 +835,34 @@
   ],
   "이란": [
    {
-    "title": "정부에 밉보여 월드컵 못 뛴 아즈문, 이란 축구대표팀 복귀",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ITDFDNGxKbExkWjNFbjRhb2RXWkpodDlsYXpicHduRDJSLS1UdHJKRERobnFNWDlvSjRBNzNwRWhEMFdZbkpIRHpPblpnSjJ1UHdDVklJSWl0bmPSAWBBVV95cUxPTi1faTNoejJvUlZNWG14X2xnd3hOVThONWhBOFN6a2d3YjZ6YUlZaERUcE4wUk85emo2RzZsQmxNSDdFRXF1djhRbGJGbWhUd0dSYzJZUHNJSmg0aXg3b3E?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-09-22"
-   },
-   {
     "title": "'손흥민에게 무너졌던 그 감독!'…대한민국의 11년 이란전 무승 징크스 끊어줬던 사령탑, 중국 슈퍼리그 진출",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XWFFXRzZLdzJseFBXOGE0a0tIeXZaNVNFdTkzTVNXdUo4S3Qxc0xiWDRtVlhsZ09yUS1EV0s5dmY4MHBpaVM0cGpUTEF1Rm9ycURnSzRzRHI0RVRiVnp5SXh0NHdRSV80NEh0SFVFbHNidw?oc=5",
     "source": "포포투",
     "date": "2026-12-21"
    },
    {
-    "title": "월드컵을 출퇴근으로? 美, 이란 축구대표팀 ‘당일치기’ 비자 발급",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95Yjdxc1l6NXplN2hESzU0VXM0aVRURGJqbkpvQmxlU2NWYy1oaUppdURKblhXUVhRYi1iNXI1aU9mN2twMjBaQURtbEVIR21MdDhYZGZB?oc=5",
-    "source": "중앙일보",
-    "date": "2026-06-08"
+    "title": "정부에 밉보여 월드컵 못 뛴 아즈문, 이란 축구대표팀 복귀",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ITDFDNGxKbExkWjNFbjRhb2RXWkpodDlsYXpicHduRDJSLS1UdHJKRERobnFNWDlvSjRBNzNwRWhEMFdZbkpIRHpPblpnSjJ1UHdDVklJSWl0bmPSAWBBVV95cUxPTi1faTNoejJvUlZNWG14X2xnd3hOVThONWhBOFN6a2d3YjZ6YUlZaERUcE4wUk85emo2RzZsQmxNSDdFRXF1djhRbGJGbWhUd0dSYzJZUHNJSmg0aXg3b3E?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-09-22"
    },
    {
-    "title": "이란 축구 대표팀 LA 도착…경기 앞두고 긴장감↑",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXTDh2dG9hWmNnOGxXNGh2bF9xMmRxNTh5RkdtSzg5d0lqTjJCdkttdDFqdDdPSlJfQ2t0d1l4Y3dYQ0p1WmhxZ3Vkc2VyZVdVVmtXNzN0S0d4V2c?oc=5",
-    "source": "KBS 뉴스",
-    "date": "2026-06-16"
+    "title": "이란 축구팀 전용기, 이라크 착륙 거부돼 회항… 미 제재 여파",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwZ19kNHk2TXFqTXZZbFVHdlctemtQekRmY0VrSmdnNkxtOUYwcERucTBfU3JRMUVvLXFNTE1JTjl0cDktc1QzU19IRmJnX3hjeWxfa3p3TlNrNG8wN1hQcEh2MzlyN01hRDNDcXVn0gFzQVVfeXFMT1pVY0dtVGxZc3oxSGlKNnhQa2xmSFk0VTJJQTBjX28zY290VzBnbGU2ekNnTXRuVDcxM1FUZ183b1Z2NXVkRnFqMDI0NjV4UEQ4VjRZdDI2OXh5T0kwbzBtU1Nsa0Z5ZGRuSF82ZFBCWTVMRQ?oc=5",
+    "source": "한국일보",
+    "date": "2026-11-11"
    },
    {
-    "title": "2026 월드컵: 막판 비자 발급과 훈련 캠프 이전 …이란팀의 여정",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HLVExb0xDZWVFa1poMUtPMlAyN1ZCc0d2VmFWdTI2SGE4RzROZWJBdFZ2cXJQeUJMWTZNd0F4M3hEZm5lNlVURndNSWEybjFqX05DWXBVcXdxVEs10gFiQVVfeXFMTW5kRlh0ZkQtakphdkFPdnd5U2Jsb3k3aUZES3BFbnUteXdpdFFYWVV0MEV6N1Y3eXVVSlhKZHhkNnk1dVc0czN4MVFmaVZMNUpzWVZDbGRhV2dnVkFFeUdsclE?oc=5",
-    "source": "BBC",
-    "date": "2026-06-09"
+    "title": "“축구 아니라 몸싸움 하러 나왔어?” 침대 축구가 소림 축구에게 악담 퍼부었다… “멀리 가지 못할 것”",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EWTRFMjJ4bldqMFoxTktMZ2x5cVhhbzFTUGtLaVB6RDl0ZWU5UUNHQUt2X0Y5WWtCMmM4OFdWcWFyUDVZdWJmcTJ1SndmSEJKUW5lZURYVGxnTi1NM1M5YkVXRmlwaGFuVG5PREJaV0E?oc=5",
+    "source": "SPOTV NEWS",
+    "date": "2026-09-22"
+   },
+   {
+    "title": "“A매치 57골” 아즈문, 논란 4개월 만에 이란 대표팀 복귀",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TbHlPUEJXaFdkdVVFanhKODlvNG90VWRlVTlsV1dWa1htaVRrell2aXZsMEJ3LXhLYVoxc1FLR2Z1dzhPNkh4MzdkZUtraktsek1XaDQ0TEdVSDVRZmNpVFFTUGNibm1xbW9iVlQyM0kyQQ?oc=5",
+    "source": "톱스타뉴스",
+    "date": "2026-09-22"
    }
   ],
   "뉴질랜드": [
@@ -899,16 +899,16 @@
   ],
   "스페인": [
    {
-    "title": "축구대표팀 모레노 감독, 전쟁기념관 방문…\"먼저 이 나라를 이해해야\"",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLbDF3RDM1bjV3U3pwbWNnd3p0S3otUmwwMzhEazRMdjd0U0p5ellzNnkyR1lSVnlhZGZGTkpLNjkzZVpLV1hmMlZQMnZRdUZUWTkxNkhaSkdCaUR5?oc=5",
-    "source": "뉴스핌",
-    "date": "2026-12-21"
+    "title": "“클린스만 보고 있나?”… 한국 대표팀 맡자마자 전쟁기념관 달려간 모레노 감독",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qS1VZSG16c3FkMUQ4V2E1WVdNM2F1bUpQUXFqbWJ3UDY3WDA0RmtvVkQ0ODFHZDR1OWFFTjJhdXhlNmJhWk1HMGxRdDlMS1Ezbi0yNGdmYTk?oc=5",
+    "source": "세계일보",
+    "date": "2026-12-22"
    },
    {
-    "title": "전쟁기념관 찾은 모레노 감독…\"한국 축구 이끌려면 한국부터 이해해야\"",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOVF5aHhmc0lEN2U1SUZxQ3FGMUdtME4zVzhydEtZNGQ5bWxTZ0Q4ZzVZS2FKQ29NS2lfRnI4U0xqOUNCVU16QkphVTBoemdWNlo1VkFOTC13eUxYNnlQcTFqMkc3SG5qTnBCaGU3X1JaMFd1aVU0elhoYkZTOEloZg?oc=5",
-    "source": "이데일리",
-    "date": "2026-12-21"
+    "title": "친구 열받으라고 40년 레알팬 됐다…그 반항아, 스페인 흔들다",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVXB4a2FJWi10WGpIR2tjNWNKLUxBUW42UF9IMThXYjRDUWptRFkxSFU2RnpweTh3Rlg4ZTZLOUE0ckYyQzJZZ0daRWg3eHFQa3dNQXhn?oc=5",
+    "source": "중앙일보",
+    "date": "2026-12-17"
    },
    {
     "title": "로베르트 모레노 누구? 49세 스페인 대표팀 출신 한국 축구대표팀 감독(프로필)",
@@ -923,10 +923,10 @@
     "date": "2026-12-18"
    },
    {
-    "title": "모레노 축구 대표팀 감독, 전쟁기념관 방문…\"이 나라 이해가 먼저\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqcElzSEp0X0tYaldhNVhFZDVXNGprTlVRSkVmY2gzazlObWdSb0tySjVGdzY5NFQtb0pyWnB1OEdiVklBT2tRWmxsMlBoRjN2Y1U0cHdNREtmcUl1WFZLbtIBeEFVX3lxTE5Ib2hzb3lMRlg0bEtXdlRLNk5lbWJaMEpOQ2dEN1VZbFdzdnZveHM0VFc2MGFSOTlOaU94dWxmQUtPTi1VVlcxd1lpa1JnVmwyU3FzNURNaGpzUUR1bWNuc3dGcG03X1lMSWJMQ0dUb3puRERSYXZhXw?oc=5",
-    "source": "뉴시스",
-    "date": "2026-12-21"
+    "title": "모레노 축구대표팀 임시 감독, 카타르전 마치면 스페인으로 귀국",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNENUdkNHQ0FrWmo4LTNiZ3lrUmp0cWtadFRsV1RSSmJrbEI4VThwNEljYVp2M3h2bnlkR2F5TU1Dd25hU2RURWt4bFVtZkNoc0hXd2U4UGZIZEnSAWBBVV95cUxQZ0xXbGx2TWVIRnVOYnNkVVVfb2xWUk1ZaG1USnJKV0x0V3FZb01rbWRZY1RicDRaUXVlU3NlTUdYZ0oyREM2Tkk1UU5WYjVrclZHVm5mcXBWTTE0OUFEX0w?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-11-17"
    }
   ],
   "카보베르데": [
@@ -987,10 +987,10 @@
     "date": "2026-11-13"
    },
    {
-    "title": "[오피셜] 대한민국 대표팀 21년 만에 꺾더니 운명 바뀌었다…‘경질설’ 도니스 감독, 사우디와 2030년까지 재계약 “팬들의 기대에 부응하고 싶다”",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iTTloTUt0NXQxd1pCeFQwNGt5NjFiWGFnSVFnTFFMMldaSjE1aEExWTl2OHkxVHVEb2NFMmZxeTVtOHJreE50cHZhQTRjby05V1IxakV1aUViZzlJdVcwU3o4ZWJLa3pxUGRHY2F1aGI4dGE1?oc=5",
-    "source": "인터풋볼",
-    "date": "2026-12-09"
+    "title": "손흥민·96라인 손잡았지만... 사우디에 21년 만의 충격패",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFFzeFlPcWw0QThsNFBzc0VTcGVPalZQRDl4LU5mSF9tY29ud2gzc2Qwdkt6aVh4RElIdUJrZFhyeXhsWldCMDg2UC1zZ1NoeEpVb25rUzBPSmE3NVgySHJIcTB0RkR2cklKUWpDbkhad2hVYXVtbW1OV0w3bmZYRUxheUJDREw5WngxMzU2RXI?oc=5",
+    "source": "조선일보",
+    "date": "2026-11-14"
    }
   ],
   "우루과이": [
@@ -1135,6 +1135,12 @@
     "date": "2026-07-14"
    },
    {
+    "title": "여자 축구대표팀, 2027 월드컵서 독일·노르웨이 등과 한조",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyZG9xTTdPMkEyOGlJSk5ESmRrWmgyZWV3eDhHbnFTa1h6NUxoT3RKQW9MVHZ4d3NoZGhrMXB6WF9CUUpIVy1qVXhzUWR5LXdiOEF6c1FmUUNXN042N1o3WTJ5b3JneVRhbVE?oc=5",
+    "source": "SBS 뉴스",
+    "date": "2026-12-12"
+   },
+   {
     "title": "여자축구대표팀, 독일-노르웨이와 월드컵 E조 편성",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pY1VSRkt0OUw0R3hfalVqb3Rna3kxV3EwOXdTV1VsWTUxTlVHLWhmQjN3RTh5R2lFVHc3emMxMjUwT2VhRnBqODVUaFJxX0x4VGxUZzFweTZPVVRlT2JDcEVCcWFHUQ?oc=5",
     "source": "뉴뉴스",
@@ -1145,15 +1151,15 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZnAzeEJfVXdEZGxsS1ZtRFFEWklmUFNCdUgxa25aSW5SSkN3QURmZjB4aURRbDUxaUpub1hTUHdHR2tXdlI1Z1lFWE9SNjRKbmdjY1RmcVVmYVZxQkhXQUxPQTlXME4xOGJrS0tVcl9RamZBZHo2N2JEcHVJNEV3cTFVWQ?oc=5",
     "source": "조선일보",
     "date": "2026-12-14"
-   },
-   {
-    "title": "여자축구, 2027 브라질 월드컵서 독일·노르웨이 등 강호와 한 조",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pdnpKOElvdnZDV2UtR2RWSzN0eEhWOE0wSWFLZFR4RGdvRVdXckVNUlNWZXpidmxtMnF3RjdyNmNNRUlpTDA1cUJnMjdOeWhiS0FlMVp1OU96ZmJjYVBWOXVVZ1lBYzg?oc=5",
-    "source": "연합뉴스TV",
-    "date": "2026-12-12"
    }
   ],
   "아르헨티나": [
+   {
+    "title": "“적절한 시기였다” 메시, ‘아르헨티나 국대 은퇴 결정’에 후회 안한다",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zN1JjbzVyMjhOMExQbjh2U1FJXzlkYzdmaVJiZ3A1TWttUWctektsNVF5WlVzcngyNVRjdHAtbG9XSDFuempaVURMZWVtbHcwb24tajNEYXVDYl81QloxSzRCWjBHMDdoSW5yYW8yNUdfZw?oc=5",
+    "source": "스포츠동아",
+    "date": "2026-12-22"
+   },
    {
     "title": "'대표팀 은퇴' 메시 \"동료들 그리울 것…하지만 옳은 결정\"",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2YV9Eb0hIYUxSOFJLR0FQZnpnMzdEcmNyZndGamRyYXM0SVR2dGlWVm5DeHN2U3VLb1MtSWV5b2pMd2g2R28tbGxvUVhyc0JSdVFJdXA5Wnk4Z0lJaGF0Tw?oc=5",
@@ -1167,21 +1173,15 @@
     "date": "2026-12-22"
    },
    {
-    "title": "“함께하고 싶었지만, 이제는 떠날 때라고 느꼈다”… 대표팀 은퇴 두 달 만에 직접 입 연 ‘축구의 신’ 메시, “대표팀은 언제나 그리울 것”",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13NnN2NS0zUEtDc2Rzc3BNQktfVkx0ZE5KN1dSc3RVM3p1TzVrZlRUblgxb1JPUkZyd3hpTGIwSGtLRUhUNFZkZzFlUjAwd3ZEZVV2ZndiR3N5aFlkVzc5R1hFQVpYS0dmWGFPRm53?oc=5",
-    "source": "베스트일레븐",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "월드컵 최다 도움은 메시, 챔스 최다 도움은 호날두…손흥민은 어디쯤",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZVF83SXpjT1NVUDBteFQyVXZrZ2MxTXJUYmFJVEEyYkFlRkdfcEwzcnJ2VGV4TV8tNlhYb25GZjRZWHBOek55VzF5dzBtTXRxbEZrdUhROHh5bXhEdUswY08zMXdLLVNiTzFLdA?oc=5",
-    "source": "뉴시안",
+    "title": "메시는 아르헨티나 국가대표팀을 그리워하지만, 복귀하지는 않을 것이다.",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnVySExtTDFZVXdYRy0xYXE1Y3Fkb2p1aGcybGJXdEk0alFwZ0gzZnROYjBpdWx1UUw4Z09LV09mVzBsS0tCMGNIWDhEVjk5ZkQ5dmV5REQyUGNIdDFTLVB4UHVNeUNuN2duSHpNMDFIRGxDUnpKLU5HOU5teTh4RQ?oc=5",
+    "source": "Vietnam.vn",
     "date": "2026-12-22"
    },
    {
-    "title": "메시부터 박지성까지… 테베스 고별 무대, 축구 전설 총출동",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LcWRtZVJEZkJubEZaeVZLb0RzYWo1STh4UHN5SnVXcFk3ZDVmUW9aREdqNWFGUGduamhRS3dWWHpaa2lBb1N6S2NFb3NXQlIwOTlKMWtyRlpNN3pnQUJidEhGYnFiRDZ2UkpETUJB?oc=5",
-    "source": "아시아투데이",
+    "title": "“함께하고 싶었지만, 이제는 떠날 때라고 느꼈다”… 대표팀 은퇴 두 달 만에 직접 입 연 ‘축구의 신’ 메시, “대표팀은 언제나 그리울 것”",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13NnN2NS0zUEtDc2Rzc3BNQktfVkx0ZE5KN1dSc3RVM3p1TzVrZlRUblgxb1JPUkZyd3hpTGIwSGtLRUhUNFZkZzFlUjAwd3ZEZVV2ZndiR3N5aFlkVzc5R1hFQVpYS0dmWGFPRm53?oc=5",
+    "source": "베스트일레븐",
     "date": "2026-12-21"
    }
   ],
@@ -1219,15 +1219,15 @@
   ],
   "오스트리아": [
    {
-    "title": "축구대표팀, 오스트리아에도 무릎…유럽 원정 ‘무득점’ 2연패",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KT3JDTVgxaWRROEItX25JWUdLQmdfNUJpS0U3Z0ZkdHpWR0ZKeUFwaUpIT0pIWkZKNUZicVh3dnZxaWZwUEtpWVJWWVU4dW43V2l3MFZ3WklZVlU?oc=5",
-    "source": "KBS 뉴스",
-    "date": "2026-04-01"
-   },
-   {
     "title": "축구 친선경기: 오스트리아 1-0 대한민국",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41alhiMHdVVVdFUzUwWkZlb3lkcE1iQ0hJZVFJSG9DaVViT180aEhyVm9tbTJBRVFaOTZITnFOa2JiU3ZpUkY1aUJJRmtrWE1Sam9nU3hEcEprMjhIMndXZVZ6bklURXJoNlVQZ0FvUlcyXy1DQndkZg?oc=5",
     "source": "Olympics",
+    "date": "2026-04-01"
+   },
+   {
+    "title": "축구대표팀, 오스트리아에도 무릎…유럽 원정 ‘무득점’ 2연패",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeVBRWGhkeVFYU1hfdlVsMGh1ZG4xa19OeTJLZkhDbk5WNFgxcFYxcVRsbWRxYTBERk5HczJVU01CWHZLcVZvclVQQXhEa3phT3hsb0pxX05wLW8?oc=5",
+    "source": "KBS 뉴스",
     "date": "2026-04-01"
    },
    {
@@ -1283,34 +1283,34 @@
   ],
   "포르투갈": [
    {
+    "title": "마르티네스 전 포르투갈 감독, 미국 축구대표팀 새 사령탑으로",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LRVpwNEdPRm9keS1Wc3BDSVJNZWhEMy1iUWZqNm1hMWRnN01VelRTNmJ4cGUzT1YtMGJuWm9DcjFXTXRfQUlRVlVKVDZCSkNCaG1QRi1Ea2VTb0M4dnZKdDZBUkl5SFlHZ2p5ZmhUMndHYUh00gFmQVVfeXFMTXBiTmUtWXJkNG43cHlPZG11anlYYXhVSU9BUzZlakdFUVMzUURZV1p3ZVU5N1FuRFNMYjZEQUFmR2l5Y2lNMFZZRFJ2T3phWlFzN0cwYjAyVkt0cHItMFlZa0o4TEl3?oc=5",
+    "source": "동아일보",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "미국, 포르투갈 이끌었던 마르티네스 감독 선임…2030 월드컵까지 지휘",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzell2Z0FxTGxfQk9wWlcxalFWeUNIczRzQmNLczBaTWJ0bDFtSVZ5N3BYZlhfajhGbXRtTWZvUGpwdjN5bmlkSWlwSDFEZnVrZmp6SGJLcnRTdWRPNXVVeEd4c05ERHR0bXNwQVdLZWprUk5qN29iMw?oc=5",
+    "source": "네이트",
+    "date": "2026-12-22"
+   },
+   {
     "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96V2V1dlVWS3lqcW4ybk84bmFyWG5mbU10c09KVXQxbWFheUFzb0tBdVRSM19tMkZYQzlzeW0xUFpsLUJVMGJ4MWo4VVZKN25IOVRFMjJJZGtYZVc1Z3JletIBYEFVX3lxTE96V2V1dlVWS3lqcW4ybk84bmFyWG5mbU10c09KVXQxbWFheUFzb0tBdVRSM19tMkZYQzlzeW0xUFpsLUJVMGJ4MWo4VVZKN25IOVRFMjJJZGtYZVc1Z3Jleg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUnRVNm1iSXZ2QXNkUDZvaEtWSmlQbmNtYzV6ZUxzRDlxWC0zbzA1RGs5cWh4Z1NZWm5uT3pBamkxeURuajVGQXRKRDZaZTF1Zjg0XzZ5YURUbVHSAWBBVV95cUxPeldldXZVVkt5anFuMm5POG5hclhuZm1NdHNPSlV0MW1hYXlBc29LQXVUUjNfbTJGWEM5c3ltMVBabC1CVTBieDFqOFVWSjduSDlURTIySWRrWGVXNWdyZXo?oc=5",
     "source": "연합뉴스",
     "date": "2026-12-22"
    },
    {
-    "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VG0zTFJOcS1FNWhsbGkyU2RkZGVxZTBQWThQMUlkeWI0NnFkQ1VRNF9xZHo0dTJmbDJnemxlRW9SQXg4ZzdiaGt6cjM2dGYwbHNMNjdHTUEtTWI2UmwybTgwSUNxbkstd0E?oc=5",
-    "source": "SBS 뉴스",
-    "date": "2026-12-22"
+    "title": "마르티네스 전 포르투갈 대표팀 감독, 미국 지휘봉 유력(종합)",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rbW1yTjB3X1UzaEwwaS1neDhwYnJoX0xhTi13Wl9qd3J2MFpXNjRMYXJud3lkaDd1TjEyaGhTbm1QeFFsYXJvRDIzOWJRanlTLURWbU4wbmdvSzhtQk9ZcVZxbmJTTjh5QjlUM0k1ZTRtTkFkaHZ4SQ?oc=5",
+    "source": "네이트",
+    "date": "2026-12-19"
    },
    {
-    "title": "명장 로베르토 마르티네스, 美 축구 대표팀 지휘봉 잡는다",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EdEF2ZE1mUzI4a1h4RVR0REZLdlY0TnZlOFZSckZDVGM3bnBKd1NkQTBIQTJrVUdvUVhtWlpKT1VDRmI1MTY1UEhaVzRhQWpRUnc4WXFaWml5YnJDdmIxc2w4N0dRTmJrM1hUVGR3?oc=5",
-    "source": "아시아투데이",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "전 포르투갈 사령탑 마르티네스, 미국 축구대표팀 감독 선임…2030년 월드컵까지 지휘",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUU0tXWTR5X21ELW42NXdEMm16aFpxcFJFYTF1Wml6T3pDTkdqSnlMNVM2STBFZU1xSTJzSTFWNkFCOWxlams0M3BFcFVuWDhDOHJBUUNWUmpVTVhfSWZfLThqWDVTZElOWVR4ZF94N0hIZw?oc=5",
-    "source": "톱스타뉴스",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "벨기에·포르투갈 사령탑 거친 마르티네스, 미국 축구 지휘봉…2030년 월드컵까지",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idWN6YlZyenZfOFkzXzUxTnlaQmVvNWI3bXZObUYyU0hxQ1JER3lvUm1aZkI1NURjZXdTclZTdzFnVDlzWkhtZUdMSkNzYlpkQ0xtYTRjWHJBakt1VGfSAWNBVV95cUxPZUFTZkI0d1VvdENjZmVoeVBhb2dva3lndHdOSVd4MHZEeVg4NmxFNWVaYnFxckxDZWN3dGJfODlHSjNUZ0xhaFZMZ1h3YUlFY295S0U1ZjNUcV9qZFMxNVl6MkE?oc=5",
-    "source": "스포츠경향",
-    "date": "2026-12-22"
+    "title": "마르티네스, 포체티노 후임으로 미국 축구대표팀 지휘봉 잡나",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFJ2VlZrT2haSTljQWdzcjhwUm5zZnNIcVNEY0tLRVdoaVVRMndtcGN2RU8wZ0dqa3FnZm5tSHFaYlZOSU5OSWtyaXlBMmdUU3hZc0h3RTlSdDJIUDFuTFdGM3RUMnJZd1RVRHE2SlQ2OTdESUtaZjA5bktJUHlCSU9B?oc=5",
+    "source": "스포탈코리아",
+    "date": "2026-12-19"
    }
   ],
   "콩고민주공화국": [
@@ -1327,15 +1327,15 @@
     "date": "2026-07-02"
    },
    {
-    "title": "‘위사 멀티골’ 콩고민주, 우즈벡 3-1 격파→‘한국, 32강 공식 탈락’",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaTNCYWtuU2lFdDREdFNISVVXY0swQU1ERzgxQndWNzdBV2RJelh1b0JjQWJZMF9jVk4xRkF6Z3B2M0FUbElpanF6UVhOMTJMQzlaVFhQejRVRzcxRE1XazJxYjJZZl9TOGQ0X3Bvd3VNQQ?oc=5",
-    "source": "스포츠동아",
-    "date": "2026-06-28"
-   },
-   {
     "title": "홍명보호 32강 탈락…끝내 ‘경우의 수’도 빗나갔다 [2026 월드컵]",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vaGl5X2tMNW8xWXhLbzUwcnVoY1E2dFlrRGE4d29SdlVERGVvNmJfQW9GLWlZcE5GdVMyZ0lFNmVXLURQdWllZ2NfT1lUQnAwUjVzQ2k2MVRadU0?oc=5",
     "source": "경기일보",
+    "date": "2026-06-28"
+   },
+   {
+    "title": "‘위사 멀티골’ 콩고민주, 우즈벡 3-1 격파→‘한국, 32강 공식 탈락’",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaTNCYWtuU2lFdDREdFNISVVXY0swQU1ERzgxQndWNzdBV2RJelh1b0JjQWJZMF9jVk4xRkF6Z3B2M0FUbElpanF6UVhOMTJMQzlaVFhQejRVRzcxRE1XazJxYjJZZl9TOGQ0X3Bvd3VNQQ?oc=5",
+    "source": "스포츠동아",
     "date": "2026-06-28"
    },
    {
@@ -1359,6 +1359,12 @@
     "date": "2026-10-04"
    },
    {
+    "title": "‘아시아 3국 전멸’ U-17 월드컵 32강 첫날 쓴맛 ‘한일전 잡아라’ 특명···사우디·우즈벡·타지키스탄 고배",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55cXBEOVp4eUg2eXhIU3YwNXd0QW02ZzdxUW9ZbUFaWkY1QU1lV1BQYjRjUW9RTFJzTFZqdlhrSVlaYUtBWnNzc2YxRUdsam8tX0RCeXpPc1hxeFNwdFHSAWNBVV95cUxNR3YyVm9tVkdIWnFjSmlaQU5zMWRRVnB3Z25xWmVueXZQdzctbmhNV19HQkpDenJjX3d6cWdlcDE3U3pZUFFiVGwzU0RrWUJaM19BRmxGU3pRLUo3OGNQNUdNTzg?oc=5",
+    "source": "스포츠경향",
+    "date": "2026-12-01"
+   },
+   {
     "title": "[포토] 파비오 칸나바로 우즈베키스탄 축구대표팀 감독",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZY2stRDJ3Si1NWnR1eFdMUk8xcW1DdFZVQ2plV0VfY0V2UFV5UjJsSnFCX25XZVRtRGJ6Z016V3RTVDFNanR5OUtIeENORTFERUpPc3NmTEZ6SW90bkRsZzBNQkRFMUg4cHlGNkx3?oc=5",
     "source": "폴리뉴스 Polinews",
@@ -1369,12 +1375,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ya09RV0NjVVBRaUZnWmNRUk1HUTk0M1M1MGNIVXFFbkpBSDgyTVNfc09hbXZ4ZkhxRG1QSFRXR0NhMzJ2TXhoT1lvRHpZb2hFOGV2cFFhRDhuMXcyZ29MSUp3?oc=5",
     "source": "매일신문",
     "date": "2026-10-06"
-   },
-   {
-    "title": "한국, 우즈베키스탄에 2-0 승리…손흥민 ‘한국인 최다 골’ 새 역사",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uQm1qZGdGbndtek5QcGNqMFlYRXljS2t0a0pIRXFKX3lXT2ZvVDYzeDhxWXBtTXd0S3huWlg0LU1YN1BwaGtlX3dKdkhLSzNZYzFUY3pBTHVMZXc?oc=5",
-    "source": "경기일보",
-    "date": "2026-10-06"
    }
   ],
   "콜롬비아": [
@@ -1383,6 +1383,12 @@
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcmxkU0VpLUt6Mzk4Z1JUYkRkYWZTa19kVDYyWE1pUEpZc3lsTzVJMUlYOXF6eDhNY2stRHJWTFFqeHFGaW1qM3ItSGNtUHFkRnlXYlRqZHJDeEl6X3NfMkJ3OTZVLVVBZnhWMElFRFZ5YjI2eFRmeg?oc=5",
     "source": "韓聯社",
     "date": "2026-12-20"
+   },
+   {
+    "title": "한국 3-0으로 박살냈는데…일본 16강 큰일났다, 이미 日 꺾어 본 콜롬비아 \"두 배로 승리에 굶주려 있다\"",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JRFJOVEVnY3VNT3dleVhYWEsxYlRTYS10VVBaZXZDcWhaZDNRVEJhdzMwTVlCMDZRdlpCekFHb0FwbTVreFQzUEVHSXZtOExhcjhqQkJOSzViM3NtTDhBdkVYN2RIZDIwZllTNmY5RXJCQQ?oc=5",
+    "source": "포포투",
+    "date": "2026-12-03"
    },
    {
     "title": "골 기회 놓쳤다고 살해 협박…콜롬비아 선수 귀국도 못해",
@@ -1401,15 +1407,27 @@
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tdXBDeWhEWHVBWHBRVzdGZE93MHNtbkFTUEJsbTBsdi00MlIxdDVqYWFqT0kwMVdzTUN0M1p3T0pJbXJSRmQ1WGlZMzQxajRVSll6anRoYUltX2dHd2E4dGIyOWlXX1dFUnc?oc=5",
     "source": "SBS 뉴스",
     "date": "2026-09-16"
-   },
-   {
-    "title": "한국 3-0으로 박살냈는데…일본 16강 큰일났다, 이미 日 꺾어 본 콜롬비아 \"두 배로 승리에 굶주려 있다\"",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JRFJOVEVnY3VNT3dleVhYWEsxYlRTYS10VVBaZXZDcWhaZDNRVEJhdzMwTVlCMDZRdlpCekFHb0FwbTVreFQzUEVHSXZtOExhcjhqQkJOSzViM3NtTDhBdkVYN2RIZDIwZllTNmY5RXJCQQ?oc=5",
-    "source": "포포투",
-    "date": "2026-12-03"
    }
   ],
   "잉글랜드": [
+   {
+    "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUnRVNm1iSXZ2QXNkUDZvaEtWSmlQbmNtYzV6ZUxzRDlxWC0zbzA1RGs5cWh4Z1NZWm5uT3pBamkxeURuajVGQXRKRDZaZTF1Zjg0XzZ5YURUbVHSAWBBVV95cUxPeldldXZVVkt5anFuMm5POG5hclhuZm1NdHNPSlV0MW1hYXlBc29LQXVUUjNfbTJGWEM5c3ltMVBabC1CVTBieDFqOFVWSjduSDlURTIySWRrWGVXNWdyZXo?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "명장 로베르토 마르티네스, 美 축구 대표팀 지휘봉 잡는다",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EdEF2ZE1mUzI4a1h4RVR0REZLdlY0TnZlOFZSckZDVGM3bnBKd1NkQTBIQTJrVUdvUVhtWlpKT1VDRmI1MTY1UEhaVzRhQWpRUnc4WXFaWml5YnJDdmIxc2w4N0dRTmJrM1hUVGR3?oc=5",
+    "source": "아시아투데이",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "미국 축구대표팀, 마르티네스 감독 선임⋯2030 월드컵까지 지휘",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44d21pUklpMnNUb0tTU0h5UEZELVdRUHNGdzBEMElGUFVqb2JhbGZOZ2dwNU5RSnp0dElHU2pScFF6RVdFeE5Zbl9ZcG5rZVQ0cDRBSA?oc=5",
+    "source": "이투데이",
+    "date": "2026-12-22"
+   },
    {
     "title": "마르티네스 전 포르투갈 축구대표팀 감독, 미국 새 사령탑 선임",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VG0zTFJOcS1FNWhsbGkyU2RkZGVxZTBQWThQMUlkeWI0NnFkQ1VRNF9xZHo0dTJmbDJnemxlRW9SQXg4ZzdiaGt6cjM2dGYwbHNMNjdHTUEtTWI2UmwybTgwSUNxbkstd0E?oc=5",
@@ -1420,24 +1438,6 @@
     "title": "[공식 발표] 잉글랜드, 월드컵 26인 명단 공개… 왓킨스 승선, 파머 낙마",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnFaVmxWWXhmbDZYWEpFTVZla1p6SFN5czhNeWZTZW9yMFN2a1VEVXg2dHBvUTR3aXZzQmI3WmJCNHNxMXRTdUZCMXFpVGJTNXdONGw0R2Y1TE05c3BlaXlJN3lEdFV6cXJmMzFHdlZBbVIxdDV0YjVzY0JFTUhWMHpHY01RMk84VjlmSGdKVUg4TDJuSDNqLUVWeTVYYUQzSnJ2XzJQV05vdC1QU3hCV21BUWNxUQ?oc=5",
     "source": "FIFA",
-    "date": "2026-05-22"
-   },
-   {
-    "title": "잉글랜드, 세계챔피언 스페인 3-2 제압…43경기 무패행진도 끝내",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92dFFub2ZIVkNGRV96UkpGSS1wZHFkblloUk5hclF3OEtGWmdyZnYyWVEzMXgxS2hiM2x0VS1rUWs0eTYzeGMtVEpRUDRoZ3VwU2VOaWZBQ3RRbkHSAWBBVV95cUxQNkdPZEVXdTVKWlRvc0RMYzNULXRMbm40UHl3Qm0yS2MwRlg3WEljOUh5LUFqR01DdGtNUllic2RQaEpoQlFSQmZWZ3JhTHhOS1A3d0R4Z1pZdEdQMUNsejI?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-11-16"
-   },
-   {
-    "title": "일본 축구대표팀 이끌었던 모리야스, ‘유럽 진출’ 가시화…벨기에 이어 잉글랜드서도 거론 “왓퍼드 차기 감독 후보...",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNkpFc3Z1ak5vNEdZalVkdjRxSHVMcFowYVRRMDhFaHBOdlpwMy01WlNhZm56MktacUstYUwtNFlZazl5TXUxRkdWUlhmcFJ5UHlRZEowRkQtNURoZ0HSAWNBVV95cUxObnRPMFZBbVlNa1BDVjhlLUtUaG8tN0FIeGw3Y19fa1lfTjI2Q19YU3o1eG0yRFM2YXlUaWY1VzM3WWFneVBpSUxFVFNqUjVVQ3d2aU1lZ19RU1F4ZVVwRXIxdWc?oc=5",
-    "source": "스포츠경향",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "축구 FIFA 월드컵 2026: 콜 파머·필 포든이 승선하지 못한 잉글랜드 – 명단·일정",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZmVid3k2R0Q2VG9vLW12aGpIb0Y2VUtHZkJteVJBcjR2ZHFIdExhdEhEQTd1WTBmNjNvWWdYb2FySmkyMWxINjVrdWVXNlpkb3dKNUswLUwtbzRCOU44UVFjQzEyRWJNaUZPS1Z4SGptV0dHTzFXRU5TeXVfdkluSWl6SFF0Ymd1cmFGRzVEYWZiQWlrZ3ZUanE5eERUek0?oc=5",
-    "source": "Olympic Channel",
     "date": "2026-05-22"
    }
   ],
@@ -1467,9 +1467,9 @@
     "date": "2026-06-28"
    },
    {
-    "title": "‘또 부러진 경우의 수’ 크로아티아, 가나 2-1 격파→‘한국 탈락 임박’",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5femVDVzFXRUlhS1R1ajVITUczN0U2RFFIWFZ2bjR1Y2lGOHBkOGlsMV9qUFFNSEg5Ui1wZ0VwNnJTSDNVVUZzSzh1TXk4SU1pdnhsYjdfZW5OdG1aUnN3VnpqVlVvaXh6T1JReTNnbUh2UQ?oc=5",
-    "source": "스포츠동아",
+    "title": "홍명보호 32강 탈락 위기 고조...크로아티아, 가나에 2-1 승리 [2026 월드컵]",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hN2lGMF9PaDlXZ0tMOHFibk9oaEN4bUNieDVXaGk4Yld5RG5uRl9rcVo4VDNCalB4eTdTSVlDclVucDFYVm5XNUViWlZ1QW00M0g2dDgxejdxUHc?oc=5",
+    "source": "경기일보",
     "date": "2026-06-28"
    }
   ],
@@ -1525,9 +1525,9 @@
     "date": "2026-06-13"
    },
    {
-    "title": "교체 선수가 결승골…크로아티아, 파나마 1-0 꺾고 '32강 불씨'",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yV19ZcFAtcUY1ZDFaa0xLanBSLU1Qa0I1dmpmVkJLNTJBX0lXR2JBbE5sTzFWbFhMWFpPckI2X2lYZEJTWk1rbUNxU3UzbVZ6Y05OaS1CaWpqdw?oc=5",
-    "source": "한국경제",
+    "title": "크로아티아, 파나마 제압하고 ‘32강 불씨’ 살렸다!",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LYkx5MHBjdWh2aTlhZmtWSHgxQmk0eUt6b1cwOHhDeFJ0RXVGS2dBaUd2ajMxSWdyeF9CY2VpZVpiNkczYm9HY1VsMHhZN1hYc2p2VnNueEMzcFU?oc=5",
+    "source": "KBS 뉴스",
     "date": "2026-06-24"
    },
    {
