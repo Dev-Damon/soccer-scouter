@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:38:01Z",
+ "updated": "2026-12-24T07:00:11Z",
  "byTeam": {
   "멕시코": [
    {
@@ -21,16 +21,16 @@
     "date": "2026-11-17"
    },
    {
-    "title": "U-21 축구대표팀, 멕시코 2연전 명단에 김민수·윤도영 포함",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mQ19zNFQyMmF3V1Z6VVIyVmpIdERRVkNnWGtjX1dIcGdZSEltWkdIWmhQSnZ3OWVyYTVONXg5NkZYOXptRGx6TWNBRUw3WEdqbmpKaG5ZTllKdmfSAWBBVV95cUxNQWl2SC1DRTJnVWtMSzY2MklCbkxHdXlYMFZOQWZPN2EtX281dEVLV0hFZk9BUUVEV0JnWXRyZDBNTmFoNjBoTzU0MGJwNmpSa25oUFdHelR4LWdYdzRacjg?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-11-02"
-   },
-   {
     "title": "한국 U-21 축구대표팀, 17일 천안서 멕시코와 친선경기 > 뉴스",
     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5qQTdHRWNTb2lQX2xaR2VlMFJUTi1aTGpKTkpERlY2X2JQMjBrT0dycEg0TXlPQVBlb2RkUVdRR3p4Wnc?oc=5",
     "source": "천안신문",
     "date": "2026-11-17"
+   },
+   {
+    "title": "U-21 축구대표팀, 멕시코 2연전 명단에 김민수·윤도영 포함",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mQ19zNFQyMmF3V1Z6VVIyVmpIdERRVkNnWGtjX1dIcGdZSEltWkdIWmhQSnZ3OWVyYTVONXg5NkZYOXptRGx6TWNBRUw3WEdqbmpKaG5ZTllKdmfSAWBBVV95cUxNQWl2SC1DRTJnVWtMSzY2MklCbkxHdXlYMFZOQWZPN2EtX281dEVLV0hFZk9BUUVEV0JnWXRyZDBNTmFoNjBoTzU0MGJwNmpSa25oUFdHelR4LWdYdzRacjg?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-11-02"
    }
   ],
   "남아프리카공화국": [
@@ -67,22 +67,10 @@
   ],
   "대한민국": [
    {
-    "title": "'토트넘 전격 합의' 초대박! 오현규 '韓 16호 프리미어리거 탄생' 청신호…히샬리송 매각 효과, 한국 축구에도 영향 미칠까",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lRGVzZXl5UXU2S0tKTVVDRWNnTkZIY2h4SnI5V0pyQVZZWG15N25EQlhRTVZqSGt4UVFyN1lVbElVcENUdDd1WDFxa0Jhcy1xcVZlaS1pNVZMWmc4?oc=5",
-    "source": "네이트",
-    "date": "2026-12-23"
-   },
-   {
-    "title": "더 ‘강인’해진 한국 축구",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VY2NvWG9SWFltY3J6WDRKcWI1QWwwZVF5VUV2U2xCM2J4WElOM3ZLSFNiaUxkbnBfR3R0eXRuYVFYb2JiMU5RQ2NuUEpEQkN0VFpTQWdJNF9MWFlWZWx3QVpqYVR5U0FYSDhDMWlXU1RJaFFyR1E?oc=5",
-    "source": "서울신문",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "“클린스만 보고 있나?”… 한국 대표팀 맡자마자 전쟁기념관 달려간 모레노 감독",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qS1VZSG16c3FkMUQ4V2E1WVdNM2F1bUpQUXFqbWJ3UDY3WDA0RmtvVkQ0ODFHZDR1OWFFTjJhdXhlNmJhWk1HMGxRdDlMS1Ezbi0yNGdmYTk?oc=5",
-    "source": "세계일보",
-    "date": "2026-12-22"
+    "title": "'194cm 16세' 韓 초특급 유망주, 유럽이 주목한다! \"손흥민, 당신의 후계자 여기 있다\"…러시아 매체 집중조명",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jQzUtak55SXQtaGFfSkN5aVd3Ti0yQlZkSC1Ib19ibU9rMDU3aUVDbm1KdWRwU3FFWDBFcUlSRUtSQ19DcGZ1R2VkQUdCY0YtRV9ueQ?oc=5",
+    "source": "엑스포츠뉴스",
+    "date": "2026-12-21"
    },
    {
     "title": "2026년 올해의 골은 손흥민! 에콰도르전 환상 프리킥 선정, 美 기자 \"축구가 아름다운 게임이라는 걸 증명한 순간\" 찬사",
@@ -91,17 +79,41 @@
     "date": "2026-12-23"
    },
    {
-    "title": "'왜 우리가 한일전에 목숨 거는지 알겠죠?' 이순신 장군 역사 공부한 모레노 \"대표팀 훈련하기 전 한국을 먼저 이해해야 한다\"",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYcEVhUVM3UXhYc1lhRnRzMjEyZFRiaVNHZWhXY2o5Z2Y0cS02dU1oR1VnZElTdTRSQVJFS2RDUHR5OElneHF0SFI3cDV3Y19qN2hwSA?oc=5",
-    "source": "OSEN",
-    "date": "2026-12-21"
+    "title": "'토트넘 전격 합의' 초대박! 오현규 '韓 16호 프리미어리거 탄생' 청신호…히샬리송 매각 효과, 한국 축구에도 영향 미칠까",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lRGVzZXl5UXU2S0tKTVVDRWNnTkZIY2h4SnI5V0pyQVZZWG15N25EQlhRTVZqSGt4UVFyN1lVbElVcENUdDd1WDFxa0Jhcy1xcVZlaS1pNVZMWmc4?oc=5",
+    "source": "네이트",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "[격변 2026] 암흑기 한국축구, 월드컵 조별리그 충격 탈락·리더십 부재 지속",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONzBPeEcwaEF6UVotVTlFRFVaejlSc1JsZzVSX21wV2I0Zmh5ZDVSUi1QcWlUdUFQUUNpaGpaU1VEQ0txQ0laQUJJZTNMNXNOQ1BScXZSdS1RRnFUV1JVbjlRS1BVVkp0akVHNmo0dEdlTERQZF9rRmliVTJSSlpYYmplYkZzUXQwdTluNGFQMHNQOUxTQU9RZ3JPQXlVaUxWaUxIc3pmSGFZMk05TFp1eVdTa1BtTWtHYnpaSGJNSGNqMEhnQ2xaU0hCbWxzTE5IS0hXV0lRRUtZeTFxRGNyS0FudkR0NkptMnJ4VnBPR1BTbnVnUkcxTA?oc=5",
+    "source": "데일리안",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "더 ‘강인’해진 한국 축구",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VY2NvWG9SWFltY3J6WDRKcWI1QWwwZVF5VUV2U2xCM2J4WElOM3ZLSFNiaUxkbnBfR3R0eXRuYVFYb2JiMU5RQ2NuUEpEQkN0VFpTQWdJNF9MWFlWZWx3QVpqYVR5U0FYSDhDMWlXU1RJaFFyR1E?oc=5",
+    "source": "서울신문",
+    "date": "2026-12-22"
    }
   ],
   "체코": [
    {
+    "title": "FIFA의 2026 북중미 월드컵 결산 … \"한국은 체코에 인상적인 승리 거뒀지만...\"",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xamJHRTRNYms4NElDN0hZc1ZuaXROZmlKdW9yTmw0cDgzcFdId1ZFVVdieHktOVBSTDcydElhQ0c4SWctU2ppVWxYaWtVRUM2eWtxOUU2UDVETjI2ZkdwSS1fZmQ5R3ZPTlhOLVZTMWhFZEZHeWhqSEpiQdIBgAFBVV95cUxPOUxTYlk2SENGNkM2THhNWTdkaVlLTXVmNzRLZVMtOEQxWldxTkVyMnVyWFptaG9qYzkzSFFSVmpSWFpvSXM1RmIxdzl0bGJTaXlvRmRxVGRZMlIwdVZfV2U5QjBnWjRCVlZWSEpvVmNvckNvdW5QNXlsZERJTE96Zg?oc=5",
+    "source": "뉴데일리",
+    "date": "2026-12-22"
+   },
+   {
     "title": "한국전 앞두고 훈련하는 체코 축구 대표팀",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tXzA5V3dkQV9iUFU5ZEtjTjlrYVRQMzZ4RVN2S0xyc0JhUjVVVU1EZEIzakR3VnlBMThjUFNyVEdES296TmwweDczMHB5bFhtTF9mUWVycFR4U2_SAWBBVV95cUxNM3ZMVndjU3FmRnQxQ1prbElHSmxpT1dETkNJQ0gwbXI2S0ZJYXNhQzVzaUxEdkh0azJHay1DQnE4RFpxN2lCeWpXbUZhcmtoa1BjWUk5MzNhbDEyTllmaHo?oc=5",
     "source": "연합뉴스",
+    "date": "2026-06-11"
+   },
+   {
+    "title": "축구: 한국 v 체코 선발 라인업 - FIFA 월드컵 2026",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVZwNG1vX01BdXAzWmhWSGlWLVU1cGVObHppbEs5eGlITVk0c2dNSUEtZWFINDFHZF9tVmxhOG1GTVBjLTV4YWpUS0xqZG84bzdGU0FMdWI0MExsSm5PNnY1LTlPcHFEUTVvV1ZwcXY3ZVJ2SnlFMVdVdEFoem1YYnE3UXpBUElzZURBQVBOV3F4a1MzSjhoVg?oc=5",
+    "source": "Olympic Channel",
     "date": "2026-06-11"
    },
    {
@@ -111,22 +123,10 @@
     "date": "2026-06-12"
    },
    {
-    "title": "축구: 한국 v 체코 선발 라인업 - FIFA 월드컵 2026",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVZwNG1vX01BdXAzWmhWSGlWLVU1cGVObHppbEs5eGlITVk0c2dNSUEtZWFINDFHZF9tVmxhOG1GTVBjLTV4YWpUS0xqZG84bzdGU0FMdWI0MExsSm5PNnY1LTlPcHFEUTVvV1ZwcXY3ZVJ2SnlFMVdVdEFoem1YYnE3UXpBUElzZURBQVBOV3F4a1MzSjhoVg?oc=5",
-    "source": "Olympic Channel",
-    "date": "2026-06-11"
-   },
-   {
     "title": "한국 대표팀 체코전 명단 발표...손흥민 선발 출격, 이강인 이재성 측면, 중원은 백승호 황인범 내세워",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5M2ZPZ2h4Wi1DbU54U0wtam9UR2p2VjlYQlM0ZE5lbmFubGNfT3NvNlowOGdHM1AtY1o4YkNjcURxU21NbWsyeDZsMk45RENLQnljQg?oc=5",
     "source": "JTBC",
     "date": "2026-06-12"
-   },
-   {
-    "title": "한국에 1-2 역전패하고 끝없이 추락한다...'9경기 1무 8패' 대굴욕, 월드컵 악몽 이어 네이션스리그 강등",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MX1ZhT2tXTC1aUDNqbVJWR0txS1pPM3lpNzI4b3RRV2Mta0R0cWNhdklvTWtLRUZrT0JXNHlydDZIRkV3SDBFeUN2OExvTnQwNGlhVE0xQ1N4M2U1OWRDd0YzN21yOWhsdVRsWkdJTGtaQQ?oc=5",
-    "source": "포포투",
-    "date": "2026-11-16"
    }
   ],
   "캐나다": [
@@ -245,16 +245,16 @@
     "date": "2026-06-19"
    },
    {
-    "title": "스위스 축구 캡틴 자카, ‘가짜 코로나 백신 증명서’ 대표팀 제외",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnlhNUk5V0FmYnYtQTZMQUxhc3BGdk9NUFVudmZyWEs5bXZydVN6cV9qMVdtdUNmR2dINHV0V1JoN2NWMzlTUmY5YmRyZElCdmdSNGRqeDBFcFpSNlVjRjcxX2E0d1pNUnBOcVVXb2tYTDFzOFlCUVQwbGZzOU1pRlVSUVhyNnhE?oc=5",
-    "source": "서울신문",
-    "date": "2026-09-22"
-   },
-   {
     "title": "스위스까지 유럽만 6개국, 북중미 월드컵 8강 대진 확정",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83ZDBSV0g0YmFqdkNXeGRiRFVVZEdQRTluQW9sdXdfYWpCUkJKaHFWOVFTY2hWZ1hROUNMa1BGNGloTm9yVzd6bE1MMk9iSGowTGI5YXdBdncxbWNNdFBpbUdhVlN5al9VeHptQ1Rn?oc=5",
     "source": "아시아투데이",
     "date": "2026-07-08"
+   },
+   {
+    "title": "스위스 축구 캡틴 자카, ‘가짜 코로나 백신 증명서’ 대표팀 제외",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnlhNUk5V0FmYnYtQTZMQUxhc3BGdk9NUFVudmZyWEs5bXZydVN6cV9qMVdtdUNmR2dINHV0V1JoN2NWMzlTUmY5YmRyZElCdmdSNGRqeDBFcFpSNlVjRjcxX2E0d1pNUnBOcVVXb2tYTDFzOFlCUVQwbGZzOU1pRlVSUVhyNnhE?oc=5",
+    "source": "서울신문",
+    "date": "2026-09-22"
    }
   ],
   "브라질": [
@@ -291,16 +291,16 @@
   ],
   "모로코": [
    {
-    "title": "수단 축구협회, 모로코·이집트 지지 속 2030 월드컵 와일드카드 신청",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53bTgweFB2T0lnRjFwakVlZ2t1NnpqbEUzYUJjdHA5Q2toV3hhY2sxV2hGWk1MeC1iSU9vejF5dmE2dXZ3YUhxUWlMUXMxTV9uZW5DTjAyNA?oc=5",
-    "source": "懂球帝",
-    "date": "2026-12-24"
-   },
-   {
     "title": "모로코 축구 국가대표팀은 어떻게 강팀이 되었을까",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xTGEyMWlUOE1RX0FVOE4zYTdROUtzS3REaVFuZTAwb1VLNmRqaVlPTkpQWXZJc0xJODdObkRId2JWQ21VSHdaR3o3bHpiSjJzdUE?oc=5",
     "source": "브런치",
     "date": "2026-07-20"
+   },
+   {
+    "title": "수단 축구협회, 모로코·이집트 지지 속 2030 월드컵 와일드카드 신청",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53bTgweFB2T0lnRjFwakVlZ2t1NnpqbEUzYUJjdHA5Q2toV3hhY2sxV2hGWk1MeC1iSU9vejF5dmE2dXZ3YUhxUWlMUXMxTV9uZW5DTjAyNA?oc=5",
+    "source": "懂球帝",
+    "date": "2026-12-24"
    },
    {
     "title": "'90계단 상승 미쳤다' 모로코 축구, FIFA 랭킹 역대 최고 순위 5위로 점프! 이제는 포르투갈-브라질도 모로코 아래",
@@ -367,12 +367,6 @@
     "date": "2026-06-25"
    },
    {
-    "title": "\"한국 때문에 우리 탈락한다\"... 홍명보호 충격패에 '28년 만의 월드컵' 스코틀랜드 초비상",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92djBmeTNXVlh3Ql9IbW9KcGhibmFCV2hTcUF2Y0JJLXpGUF9pYWtXbFIxNlRwMEp1aTUwU0s2VmlweGNabE5HVXc0VS1HQmRkX2hMamsxcURvYzMxRjZ4bmhFYWVWUUlDcEHSAW9BVV95cUxPTW1FZ252TzhKc3VRSFdEUXFROUVSR2lvTUFPTlBCUlE4cC1INnFYSnZ1LWpjbFlrWi1taDlWWXpGWEw1RGw4UVppQjVubk0zVDZ0MlljRktZcjlKM2lYUG05LWFiYzdDZS1lQUl5MG8?oc=5",
-    "source": "머니투데이",
-    "date": "2026-06-25"
-   },
-   {
     "title": "[북중미 프리뷰XC조] 너를 잡아야 내가 산다…아이티 vs 스코틀랜드, 승점 3점을 둘러싼 ‘치열한 혈투’",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JUzR3MnZnREt6NDRlM3g0dUxaTzdVM2tETkZkeEdUWEEwcmJsQ3NxNEN1V2REU1ZVMzBjU1RNQUFhWWU1M3hzUmhEbjAyTVliMnFxUXNBempMc3ZPSkHSAWNBVV95cUxNazhCX3pCYVpNS01kYTlTbDlBcXZEdk9tb1dkUUdla3NSRlpEZ3U0RF9ueXd5X1Nmb240MWtFRE1mc1RkMXdGc0h0Slk1c1lWTU1YanVGN3hYUDhNRU1rd1lCTW8?oc=5",
     "source": "스포츠경향",
@@ -382,6 +376,12 @@
     "title": "32강 진출 실패 후폭풍‥스코틀랜드 감독 사임에 우루과이 전세기 취소까지",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zZ3V3MEFuUFhtTTRLckZYRXhyTEMwTmxSWDYySHp6d3VCTmVmdGQ3S3hjYzFtMnN0cDJvSHZxUlllMDMwWkxNQnNMenpaN0dLTDhPMC1XS2tmX1dBNnBlbzd6c0haWDBzOXZsbkRRaHhhZXZHV1kwSNIBeEFVX3lxTE1xN1ZOcmtycnRqZHkwcjZ3QWpWRGM2ZUozZFVmYzR3cXBwakQwaUhPdnM5SmM5dGp3UjMzOXdxY3VhQWdNZmZPWGhodXUtYjhJcjV5b0hDalVRN2FQRWQxLW93Z2lrWllRZ3lJZTVpZ3QwbGxBd2h4Xw?oc=5",
     "source": "MBC 뉴스",
+    "date": "2026-06-28"
+   },
+   {
+    "title": "32강 탈락 팀, 후폭풍... 감독 떠나고 전세기까지 취소",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lRzUxZEwyYlozTU1nS2FFclQ4cl9mdmwxUzY1LXpZSFk5dTVPTjJLSzhZODk0clhXUnEtUWNuUWJtNzQtLXhVc184eExaVTg1a3piLUZabkdCdUZnSlcwb3lyM19kUG9FQjQyelFR0gFzQVVfeXFMT3pfLWM3Y2dNSXpMZ1RUemdia1VMekJlODVZUWZRMk5wMkRYVWcyQmFVZ3hPOWdjbnJFWVIyZS1Xel8zNU5nTVV4ejRTYWJnWVdhLVcybnBBRGtaUVVMbkdvRGRUTXhVdFJvMFItWDU5LVZLYw?oc=5",
+    "source": "한국일보",
     "date": "2026-06-28"
    }
   ],
@@ -463,6 +463,12 @@
     "date": "2026-10-03"
    },
    {
+    "title": "포스테코글루 감독의 알 나스르, 사우디 슈퍼컵 우승",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13V21GU3M3NEFlV2dGSUNpQmpLc1lPalpYYTF5T01RekM0VmFlUXBRYVFRUTN0RHFXbVJFb0ZxOEpIdmY0emt1b1lzbHdvQzJuZUtKSFFWVjNHajV0Q05KT29NVDc2VV9kQzQ1ZkhMcmo?oc=5",
+    "source": "호주 톱뉴스",
+    "date": "2026-12-24"
+   },
+   {
     "title": "'김은중호' 올림픽 축구대표팀, 호주 원정 평가전 1승 1무",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mVzV1eGJlZ2J6WEdBWERrbnpvNHc4N0tBSEhQNS1wOTNwZ0NMcm5fSjhNbTZ2RjRnRHBkR2piN004NTlsdzNtU2prRVZRbl9VWVhmVDhsZDRpdjDSAWBBVV95cUxObTN2dXFFeXdhZFMxYVN4a3I0YmFWb0JMZDg0aE9DX20tdzJsZ1AxOFhyN2s4SXkxUHV3bmlLenNydWttVmpIMENzbzNfb094REtIZWdYVWRNS1ZfcjBtYnc?oc=5",
     "source": "연합뉴스",
@@ -473,12 +479,6 @@
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sNXd5SC14dnc3cTZQTzk4NjdSb3dtSy10aVVZdlg3WUNRcER0dTJiaFc1b3NMTHhlRlVoNEJ6Rl9HRUtGZkg2ZVBCbDR4V0tVZlBLeg?oc=5",
     "source": "뉴스1",
     "date": "2026-11-14"
-   },
-   {
-    "title": "김은중호, 호주 원정 평가전 2-1 승...윤도영 PK 결승골",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2X0h1aThEOGRBNjdla3l5RlhpdzZiall2RHVNUXg3eTZqa0xNMERmMEtNMXlaaE95elpWV25zZXU5S1FVZFpIdWNQaGdDN1Z0aTdWN1J3?oc=5",
-    "source": "중앙일보",
-    "date": "2026-10-03"
    }
   ],
   "튀르키예": [
@@ -487,6 +487,12 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wMzVQOWs2UGRVbnEwTmpCWWpNVFJhNWRiSDhNSVZ4UU9JblVpMlZ6QjkzUjMxQVZWbF9WTmtyVVdKRjRRRThnZnhUcWR3ODhubGdrNmpBdmJ2SXNIWl9YT2lpUXZrVkNJZUtyaXR2c3ZrV1otbmJPWnprUnBqdw?oc=5",
     "source": "스포츠조선",
     "date": "2026-12-18"
+   },
+   {
+    "title": "월드컵 광탈도 열 받는데→감독은 어이없는 변명... 튀르키예 팬들 폭발 \"3차전 볼 것 없다, 당장 잘라라\"",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qbGhzSUVwYUNzaEI2M1JYdGN5dXNGa25fZkozbzNxYTFOOHBreXE4V2pIb1U3Y0Y5R0Y1WDBJMERBUVhHeWV5NUxsUTFvSUc3dnJNSVZBc2JESzFYTXo1dms2N2MxZUZ4ekHSAW9BVV95cUxNMHI2Zy1xb2VhQVpSQmVKcWlxZ21zX1IzeEdDYzBkWFRfeHdiQWEzNEhwUE1tZU1YYWhTTV94bjA0a1RwX0pybzAyMXNEUnJoZnpfeG9aSW54akQ1dDhfX1B6Y2xNenlmWC03WXd4WVE?oc=5",
+    "source": "머니투데이",
+    "date": "2026-06-21"
    },
    {
     "title": "월드컵 조별리그 탈락에 네이션스리그 4연패…튀르키예, 몬텔라 감독 경질",
@@ -505,12 +511,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRWDRpcWZpRnRaVkZXbWczYTlmbEl5a285Y1J4dUU5Y2dZRDViTE1qREtQZlpNNFYtRzRXTFdSU1hxLTZxSkdKbGtESHh4SkxVbmtQLTZsU3lKNDNPQWtIUmFn?oc=5",
     "source": "매일신문",
     "date": "2026-12-15"
-   },
-   {
-    "title": "“홍명보는 그만뒀다, 몬텔라도 나가”… 튀르키예서 소환되는 ‘K 감독 경질’",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOel9QTjRvZE05UU9fT3U4ZjA0UmNLWFctX0VJZVhibnE1TTNyN1FyLU5lalIwVF96Z0dMRmY4clNjNTFkajhxZ1VyNWRxU0ZpeDBfWlVfUEN4dW5kcHh5bUVFdms0NTNmdWR0djU5eWpjZ0FvY2tHTnE1UjhoOEhWa0tFbWlZSlZsZ2cyN0xCaE52S2ZhWDJyOGZBZC12Zw?oc=5",
-    "source": "조선일보",
-    "date": "2026-07-13"
    }
   ],
   "독일": [
@@ -519,12 +519,6 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tSkctVUpQZVBsUk1UQ0FfdVo4dGZubk9QVG9OUk84NVZ1T2JLcWtBOXF3WkVrWjd4RDMyR3FadDlaWk16UkFjYUJHZGNQdFlNczQ2TVIzcW9NX2PSAWBBVV95cUxQZUk1UndkZ3lXcGtUOHNCX24wdzJlSGw1eEE3X3NDM1NkY2VDMGV5Tm5zZHd5a1FxTnN4aXpKbXdRelg2Qms3TWpoZnhoWFpQYXN6MUFIZW5JWmZEWHFjQjM?oc=5",
     "source": "연합뉴스",
     "date": "2026-09-28"
-   },
-   {
-    "title": "‘마지막 아디다스’ 입고…독일 축구대표팀, 네덜란드 5-0 대파",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hazVNM2VHaU44ZjUzZzhkTXI1UzJIN3J6TmZjeUZZdFJvTTV0TEJZQ09zSjRmOFE4TGg4eWlSaGJkWjNvMi1aemdCSzV1ekhZSnhCQUpUS2dhaFFZZDR1Wm9PT2k?oc=5",
-    "source": "한겨레",
-    "date": "2026-11-17"
    },
    {
     "title": "여자축구대표팀, 독일-노르웨이와 월드컵 E조 편성",
@@ -537,6 +531,12 @@
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxSUk4RDdFRzd6UFVIZ3dSY2wya0RrakFxQklTZHJNWUVYMi1UZEtSMjVGMnlvNGZmckQwV01PZGNZUkhicXZBUGJR?oc=5",
     "source": "시애틀N",
     "date": "2026-11-19"
+   },
+   {
+    "title": "‘마지막 아디다스’ 입고…독일 축구대표팀, 네덜란드 5-0 대파",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hazVNM2VHaU44ZjUzZzhkTXI1UzJIN3J6TmZjeUZZdFJvTTV0TEJZQ09zSjRmOFE4TGg4eWlSaGJkWjNvMi1aemdCSzV1ekhZSnhCQUpUS2dhaFFZZDR1Wm9PT2k?oc=5",
+    "source": "한겨레",
+    "date": "2026-11-17"
    },
    {
     "title": "\"가족 건드리면 떠난다\"…독일 축구대표팀 클롭 감독의 경고",
@@ -565,16 +565,16 @@
     "date": "2026-09-10"
    },
    {
-    "title": "퀴라소, 월드컵 역사상 첫 골 기록했지만…독일 7-1 대승",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KU3l5UFNpeTFrY09UdlRYUnVzdUR2SDF5R0xYQzE1QnlCLU1pOU9xdVBBU0J5c3Zpcy01M2NZYlVVdUhfMlptYjdabFJBNDYxQmxtMg?oc=5",
-    "source": "JTBC",
-    "date": "2026-06-15"
-   },
-   {
     "title": "‘인구 15만’ 퀴라소, 월드컵 이끈 명장 아픈 딸 위해 대표팀 감독 자진 사퇴",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeHBSVkpEN1hDNFVMbl85ekZYa3k5WW1CUUdUUHRxYXVNYlNiM3BHSFFlNGhxUkdjblJmS3Y0MkJrR1VNUFZ1X0ZrX3BsanpPcS00eEtseWJYU2MxRnFOYzdmVndsR01OQ0ktTmp0dzBGVmJJckpHeENfd1lCQUFYek9qaw?oc=5",
     "source": "조선일보",
     "date": "2026-02-25"
+   },
+   {
+    "title": "퀴라소, 월드컵 역사상 첫 골 기록했지만…독일 7-1 대승",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KU3l5UFNpeTFrY09UdlRYUnVzdUR2SDF5R0xYQzE1QnlCLU1pOU9xdVBBU0J5c3Zpcy01M2NZYlVVdUhfMlptYjdabFJBNDYxQmxtMg?oc=5",
+    "source": "JTBC",
+    "date": "2026-06-15"
    }
   ],
   "코트디부아르": [
@@ -597,16 +597,16 @@
     "date": "2026-08-01"
    },
    {
+    "title": "한국축구, ‘무패 무실점’ 코트디부아르 방패 뚫어라",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93azlpS0lmdUJOUjNjR1ppU2JObndncW0xVm5UenBBSjV0NjNpWF93UmtZYlNpb3U0OUN6d1NVVFp1OHN2MFUxcTV6RE1CMlFsb2dzc182bFkzZmtXS191QlhBeXgwQlg3ME5iSWVn?oc=5",
+    "source": "아시아투데이",
+    "date": "2026-03-27"
+   },
+   {
     "title": "코트디부아르 후반 45분 ‘극장골’…에콰도르 격파",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QbE9UWnF6dmJYTlBWU1l2Z3AzM0ZFSlRZNTRKTXdYSWFPQUkxMjRCT2ItOExIZ1VfUWQ1dC1uZFhOejFzTWh5UjZ1U3Azb29lRlRkSA?oc=5",
     "source": "JTBC",
     "date": "2026-06-15"
-   },
-   {
-    "title": "’한국 사령탑 후보군 거론’ 르나르, 코트디부아르 대표팀 지휘봉…10년 만의 복귀",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lUUZydHhlMXJ6ZVJuVmZDWU10LWtxM3M3d0d2LU92Z0NKLUt0anVtYkNfRENtNExmTzNCRS1pRk00eTJCbl9BX0tEempsY2phdllYQnBtVHpXSjgxWm94cWVFNTd0cjA?oc=5",
-    "source": "연합뉴스TV",
-    "date": "2026-08-05"
    }
   ],
   "에콰도르": [
@@ -629,16 +629,16 @@
     "date": "2026-11-25"
    },
    {
+    "title": "투톱 오현규·손흥민 골…모레노 체제 축구대표팀 에콰도르에 3-0 완승",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHUWhyeTdKV2FNdEZqZlVSd2MxRTZxQk5JTGI4Z3JOc1o1NFZDWXZHMmJqeTU0R2JIaUpDblpzSnNFeDJORGtTZ3RVNUpCTUVvUVV4aUE5d1o1NWN5d1JjcVVzUVY?oc=5",
+    "source": "한겨레",
+    "date": "2026-09-24"
+   },
+   {
     "title": "U-17 축구대표팀, 조별리그 전승으로 월드컵 32강행‥에콰도르 3-2 제압",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OdzZvTG9KUldVOEs5c3VNX2lNa3p3ZExWX0l6dTJvcmtnMGVGRjdnRWE2ZjZnQW9DUGVQVVJqRHlHbl9YQTZZd1FWLXpINS1zYVo1dGVFX29LTG83cVU1Sld6WnRmNTJzV3h2VllFcTZJLUlweFHSAXZBVV95cUxQWjB1QXl3QlltcDBwZFg4SjRHLVVKZFkwOXRvZm9IbllmOXNGQnVoNUFoY2E1a3Q4ODBPcUY2Z0Z3RGtZSUk2UGtwVlB0bExoRWZiVlNPZnpiMVZETHFkbGZ3ckNudW16NUR0TUIwQkJUZDlhbVlB?oc=5",
     "source": "MBC 뉴스",
     "date": "2026-11-26"
-   },
-   {
-    "title": "한국 축구대표팀, 오늘 A매치 에콰도르전…중계 어디서?",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HOXlsQVhyRFgtNkdKVDZKMWZWandTMFBhOWlMem1fUnJqSFRhaU4wazZWUVh0SXk0WkMwWXBvTjdUVGlFRDFsVWNZQXFSTDBJZkRfTA?oc=5",
-    "source": "이투데이",
-    "date": "2026-09-24"
    }
   ],
   "네덜란드": [
@@ -647,12 +647,6 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LMjV0UzRJVHA2MVlSM3lnS1RzajZJTV91ZXc3YXlKa0cxV1kxa3BmMGQxSHM1bG05U2NvVDkwMXB4Ui1yNkhLelo2TWZCaEJwNThLNUNiclpIQdIBX0FVX3lxTE1oc2NweXRwUkdtaUdvRjc2THhMbXAyUnhwQzJaanl3d0c3NUREVGkwOFlqSEpMcG5hRFc5dFFydU5xei1Cbk53YnZEdlVZMUZTcEJvNHUxWTI5QlU4dGRv?oc=5",
     "source": "경향신문",
     "date": "2026-08-13"
-   },
-   {
-    "title": "‘마지막 아디다스’ 입고…독일 축구대표팀, 네덜란드 5-0 대파",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hazVNM2VHaU44ZjUzZzhkTXI1UzJIN3J6TmZjeUZZdFJvTTV0TEJZQ09zSjRmOFE4TGg4eWlSaGJkWjNvMi1aemdCSzV1ekhZSnhCQUpUS2dhaFFZZDR1Wm9PT2k?oc=5",
-    "source": "한겨레",
-    "date": "2026-11-17"
    },
    {
     "title": "'월드컵 8강' 벨기에 축구팀 감독에 네덜란드 '전설' 판 보멀",
@@ -671,9 +665,21 @@
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNk9KWmNJQXA1dmpBRGRHVWl5Q0J0X2htVk5CX0lNUFJ5djk4c0ZQdGQ3RWk4dzlEdllHRFZkQnVJbzNCOGtqNlVVS1RFNXZIUFd5UlhlTkd4dktaTVB3NDEySE1RZDN5MnfSAW9BVV95cUxON19ZVGxsUi0xLUNhM3lLUWlMRURmNERPVVc5bW5acHppcWc0eWZrMHBaQmFTdjFTb2hhYWdUUzRBSl9yS1JuYnhRTE5ta3dULWE4dXpyMWk2OUZKU2lXbmNlXzFPNmZBdWY2ZnM2cUU?oc=5",
     "source": "머니투데이",
     "date": "2026-12-22"
+   },
+   {
+    "title": "[분석] 48년 만에 외국인 감독…네덜란드는 왜 사비를 택했나",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RcHd5Mmpia1Z1MnpSSU5kdFdyNERfNk9lemcxbEtLSkNmRHo2RXRqMjhUelE4SUJYNzlVeUVrcmxkWkQ1MXc?oc=5",
+    "source": "Daum",
+    "date": "2026-08-12"
    }
   ],
   "일본": [
+   {
+    "title": "\"일본은 17세도 A대표팀 축구를 한다\"… 무명 선수 출신 U-17 사령탑의 '징비록'",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwMkNkYVJhVWdyOWJqamN1TzJzSlBfZEEwSFd3NTdlYXg0eks4T3NUQVVrREdKVncwckhsQlJaWkVBREhGRHVCeE1RdkgtTGRteTM3MDJ3?oc=5",
+    "source": "중앙일보",
+    "date": "2026-12-24"
+   },
    {
     "title": "“2030 월드컵 4강이 목표”… ‘前 수원 삼성 코치’ 이하라 신임 디렉터가 그리는 일본 축구의 미래",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpQkw5RVJLNksxTFNIQW1UMzE4eVZoYmpWdC14TG5FUTRuYlUxMUFab2hCN19KdlFIeDRpTTM2bWp6ZldlSnZNdUlGOFFUNjNIZHZNaWFIX3dKWFFBY0JYMU1pWC15ZUZINFNpYUt3?oc=5",
@@ -687,31 +693,19 @@
     "date": "2026-12-19"
    },
    {
-    "title": "북중미 월드컵 32강 탈락에도 목표는 원대하다…日 신임 대표팀 디렉터의 당찬 선언 “2030년 월드컵 4강 목표”",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBydXMtXzExYS05clRFUldGTWlBemdFS0UycEhfUElrWTdmc25qUl9jYXh0U3VpN1VnU2tWdlRYRlJEMjNBWmk5dTNUSXluM2YyY3Y5X0pCa05fTWJSSi1MV1RXMWN1S2ptUnQ1eDg0S2tnUzZx?oc=5",
-    "source": "인터풋볼",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "JTBC ‘성접대 의혹’ 보도에…일본축구협회, 심판 4명 조사",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZHBsSFJWLWtqSTd2YlQwZW5xNE1uaDBqT0IxMlN5TGlxZUM3cjM5M3otaVdxT19HUHdYbTNTX0J2cUVSSC01ZWdiRFlCYmw1RnZibThsbkc1ZThpdVNla2luZkdwQ05PdWQweGdRbU4xcGhHV1pj?oc=5",
-    "source": "JTBC",
-    "date": "2026-12-23"
-   },
-   {
     "title": "일본축구대표팀, 12월 30일 오사카서 A매치…상대는 베트남 거론",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XSkJ3UTRaN1FTam9qb0lLeWVYVWdJWUhiNFhVN2RzYVpKbkFvRFZWVDJtdDdSSEhRNE1xTUU1OUgtTC0ySF9JMlB4QWYtd3ZEbzZVYnVyYmpOX0HSAWBBVV95cUxOYTA0SW5nQ245OGlEeG9BUVJ2Zmk3R3JRZnBDV3dVcEZTZXlYVlJkekJxQ3BtMkRHTFFZLXV1SzFOWWdoNV9HR1RtWUktWTdCN1BpZkJyM05zMlR0RlpPRFM?oc=5",
     "source": "연합뉴스",
     "date": "2026-10-16"
+   },
+   {
+    "title": "북중미 월드컵 32강 탈락에도 목표는 원대하다…日 신임 대표팀 디렉터의 당찬 선언 “2030년 월드컵 4강 목표”",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBydXMtXzExYS05clRFUldGTWlBemdFS0UycEhfUElrWTdmc25qUl9jYXh0U3VpN1VnU2tWdlRYRlJEMjNBWmk5dTNUSXluM2YyY3Y5X0pCa05fTWJSSi1MV1RXMWN1S2ptUnQ1eDg0S2tnUzZx?oc=5",
+    "source": "인터풋볼",
+    "date": "2026-12-24"
    }
   ],
   "스웨덴": [
-   {
-    "title": "[오피셜] PL에서는 0골인데 대표팀에서는 애국자...요케레스, 2026 ‘스웨덴 올해의 선수상’ 수상",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54bGd1VmNGbUxNLTFscW5hV0NtWXQ0eDhjOGFTMWxudjA0cWw0NEd1SUgtZVNGN20xSlptSVdUR0p1VG42V2xKSmNwQkFDNGpwT0pDZVlZLU1WZWozazdOaS1iczRxem9fVE8yNmV3eXlTdw?oc=5",
-    "source": "fourfourtwo.co.kr",
-    "date": "2026-12-17"
-   },
    {
     "title": "[월드컵] 일본, 스웨덴과 1-1 비겨 F조 2위…32강서 브라질과 격돌",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PZzFvM3BqTjhlTmlxZHdWVktYV3JQeUFwUjZKRGlPQjUzY0NfakIzZHBsMzRybi0xQXNKN25XMHRhdzBzY09CZk1yY3pOUEhwZVNKRVJDOUd1SmfSAWBBVV95cUxQZDRWZWYtZWZrMmZwb1ZJa1diZXYwdXliRmwyVUFCOGJGakNidFJKZl81azhSRE82OC03TkZicXRvU3RfNWdXY0JKaWZSbU1KS00yaW4wUkNsMGE3UXkwaDI?oc=5",
@@ -723,6 +717,12 @@
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PZktOMlBYd01LU3VGdThsOTRpek0td2tUQ3lsRVFOTHdFSVd5SkV3U0M5V3hndnZ4cWNYbGZZSG0wTTgyUERnY2ZRQWRKMnMzakk1Ug?oc=5",
     "source": "JTBC",
     "date": "2026-06-25"
+   },
+   {
+    "title": "[오피셜] PL에서는 0골인데 대표팀에서는 애국자...요케레스, 2026 ‘스웨덴 올해의 선수상’ 수상",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54bGd1VmNGbUxNLTFscW5hV0NtWXQ0eDhjOGFTMWxudjA0cWw0NEd1SUgtZVNGN20xSlptSVdUR0p1VG42V2xKSmNwQkFDNGpwT0pDZVlZLU1WZWozazdOaS1iczRxem9fVE8yNmV3eXlTdw?oc=5",
+    "source": "fourfourtwo.co.kr",
+    "date": "2026-12-17"
    },
    {
     "title": "F조 3위 스웨덴에도 밀린 홍명보호…32강 경쟁 5위",
@@ -757,16 +757,16 @@
     "date": "2026-06-17"
    },
    {
-    "title": "강팀 틈새 노리는 튀니지, 무기는 수비력",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZLWZXZXRJSjE1LVdkNGMtclRTU0E4MzlGNjdId2MzdlI3cmRyYjFTd2JyWUxNSTVnSkJQTENCSUZUcUZFNU16TVBwVDRKV2F3N2FiN3gyX0NNNHh4YW1wU1FWOXl2NjRyZmpLeTBzaDdTZ2otNy13cFZEd9IBgAFBVV95cUxOdl9nREhVeE1DSUNscWtkSUUxQUUzWS10eGxsN0F6aVhVVEJKNFRBLUE2blIwVU0zSHpzd1ZIN3B4WVVlYm1mWkx2c2twMHU1SFQzS0hvdjBkSDVsZFB5TnRDN3pxVl8weXRIQWJ2bUZjYVdFS1l4cFJobUJ3S29PcA?oc=5",
-    "source": "뉴데일리",
-    "date": "2026-06-11"
-   },
-   {
     "title": "[2026WC] '절정의 공격력' 일본, 튀니지에 4-0 대승... 亞 최초 4골 대기록",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GalBrZ25UMmlZaFdUblhTVVN3em4xc3FpX1NTLVdvWk9faUhqWEIwTnRUbWFpbE9aeGRjcF81amRtNmNlWGRnNUxSZ1UwVmhMQ2hMWjg4UURGWmtk?oc=5",
     "source": "뉴스핌",
     "date": "2026-06-21"
+   },
+   {
+    "title": "강팀 틈새 노리는 튀니지, 무기는 수비력",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZLWZXZXRJSjE1LVdkNGMtclRTU0E4MzlGNjdId2MzdlI3cmRyYjFTd2JyWUxNSTVnSkJQTENCSUZUcUZFNU16TVBwVDRKV2F3N2FiN3gyX0NNNHh4YW1wU1FWOXl2NjRyZmpLeTBzaDdTZ2otNy13cFZEd9IBgAFBVV95cUxOdl9nREhVeE1DSUNscWtkSUUxQUUzWS10eGxsN0F6aVhVVEJKNFRBLUE2blIwVU0zSHpzd1ZIN3B4WVVlYm1mWkx2c2twMHU1SFQzS0hvdjBkSDVsZFB5TnRDN3pxVl8weXRIQWJ2bUZjYVdFS1l4cFJobUJ3S29PcA?oc=5",
+    "source": "뉴데일리",
+    "date": "2026-06-11"
    }
   ],
   "벨기에": [
@@ -783,16 +783,16 @@
     "date": "2026-12-22"
    },
    {
-    "title": "벨기에·포르투갈 사령탑 거친 마르티네스, 미국 축구 지휘봉…2030년 월드컵까지",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idWN6YlZyenZfOFkzXzUxTnlaQmVvNWI3bXZObUYyU0hxQ1JER3lvUm1aZkI1NURjZXdTclZTdzFnVDlzWkhtZUdMSkNzYlpkQ0xtYTRjWHJBakt1VGfSAWNBVV95cUxPZUFTZkI0d1VvdENjZmVoeVBhb2dva3lndHdOSVd4MHZEeVg4NmxFNWVaYnFxckxDZWN3dGJfODlHSjNUZ0xhaFZMZ1h3YUlFY295S0U1ZjNUcV9qZFMxNVl6MkE?oc=5",
-    "source": "스포츠경향",
-    "date": "2026-12-22"
-   },
-   {
     "title": "축구대표팀, 32강 가면 벨기에와 맞붙는다",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jd1lWRWd6RzA4RDA2ckZET3pkbFpOOEktS0IxaWZkN29LNlhQTTFJX1FxNjhvSm94TzEtNGFOOFNHNTlidlcxbE9VRGxINmw3OEVvdFc1dHhjU1E?oc=5",
     "source": "KBS 뉴스",
     "date": "2026-06-27"
+   },
+   {
+    "title": "벨기에·포르투갈 사령탑 거친 마르티네스, 미국 축구 지휘봉…2030년 월드컵까지",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5idWN6YlZyenZfOFkzXzUxTnlaQmVvNWI3bXZObUYyU0hxQ1JER3lvUm1aZkI1NURjZXdTclZTdzFnVDlzWkhtZUdMSkNzYlpkQ0xtYTRjWHJBakt1VGfSAWNBVV95cUxPZUFTZkI0d1VvdENjZmVoeVBhb2dva3lndHdOSVd4MHZEeVg4NmxFNWVaYnFxckxDZWN3dGJfODlHSjNUZ0xhaFZMZ1h3YUlFY295S0U1ZjNUcV9qZFMxNVl6MkE?oc=5",
+    "source": "스포츠경향",
+    "date": "2026-12-22"
    },
    {
     "title": "'월드컵 8강' 벨기에 축구팀 감독에 네덜란드 '전설' 판 보멀",
@@ -809,16 +809,16 @@
     "date": "2026-11-14"
    },
    {
-    "title": "수단 축구협회, 모로코·이집트 지지 속 2030 월드컵 와일드카드 신청",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53bTgweFB2T0lnRjFwakVlZ2t1NnpqbEUzYUJjdHA5Q2toV3hhY2sxV2hGWk1MeC1iSU9vejF5dmE2dXZ3YUhxUWlMUXMxTV9uZW5DTjAyNA?oc=5",
-    "source": "懂球帝",
-    "date": "2026-12-24"
-   },
-   {
     "title": "이집트 축구대표팀, 시애틀 체류 불허…월드컵 앞두고 다시 스포캔으로 > 시애틀 뉴스/핫이슈",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNMVhVQ3JlOVRsNHdqeUlHUUJvQkM3eVhzSlctaWJxNU9VTV85eFRwODJ5bDhzaU5mSHlMdGxsWDRSYzc5eHYtNkxB?oc=5",
     "source": "SeattleN",
     "date": "2026-06-24"
+   },
+   {
+    "title": "수단 축구협회, 모로코·이집트 지지 속 2030 월드컵 와일드카드 신청",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53bTgweFB2T0lnRjFwakVlZ2t1NnpqbEUzYUJjdHA5Q2toV3hhY2sxV2hGWk1MeC1iSU9vejF5dmE2dXZ3YUhxUWlMUXMxTV9uZW5DTjAyNA?oc=5",
+    "source": "懂球帝",
+    "date": "2026-12-24"
    },
    {
     "title": "‘메시 특혜’로 기울어진 운동장?…이집트 감독 “심판 불공정”",
@@ -827,10 +827,10 @@
     "date": "2026-07-08"
    },
    {
-    "title": "이란, 이집트와 1-1 무‥한국, 32강 경쟁 8위로 밀려 [월드컵]",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90OEpUSEZfRGtqREk0MkNvMmFadk1JQWZkMDlNWmx5am1sRDExNnBTek1jamRpN2s4a2g0RlYyNHFzQ1RrNEJLcWxfYmJENEJRMFNYVzdOcWlEZVc4RlRZME40NzV4ajZlY3BsWmlJdGhqa2o0WGfSAXZBVV95cUxOdWlxSDRTOHJBV3FQV0pzU0NrUVZsdlh2WVZORjdwV0lQUURBd2djYU9FSUQwaXhhemNQS2NyOHZhYzVaY1ZFa2wxWHI2Q1Q3MHFWalk0QXZOZ0R6ZmtERFpQOHhMUlFKdDBqUzVzaURIdjNISlZ3?oc=5",
+    "title": "FIFA, '월드컵 아르헨티나전 판정 비난' 이집트 감독·선수에 출전정지 징계틴",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpSzFfMHJVNmNvNjBiSTN1clRWZmdtY29rOEVITjB5eklRUElab2ZQWnduMVYzQ2V4ZDJNSlJCdkp6b2FjOG8zUFdxZml2ZUViUUJSczRfN2dSRGoyeTVOdWJqWVV0WmRycjk3S283VGxSWU4xSFE?oc=5",
     "source": "MBC 뉴스",
-    "date": "2026-06-27"
+    "date": "2026-10-20"
    }
   ],
   "이란": [
@@ -899,15 +899,21 @@
   ],
   "스페인": [
    {
-    "title": "'월드컵 우승 女선수에 강제 입맞춤' 前 스페인축구협회장, 성폭력 유죄 확정...그런데 당장 축구계 복귀 가능하다?",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zcXNqck1LekwxV0VnMnNTbjBlTFZEZzg3OW9ndnZfRkxMYllBZGpySGdNczUtUjZwQjMzd1doZ1plWmloTVVrTXI0TllqVkpnQ2FRZDltWkVxdl9tX1pkbVc4bGJOdUNqUGfSAW9BVV95cUxPUGNyTjhMUzlNeGFlZ0oxM1JCR1RkWXZpOFNPd2xTdFA4dl9iUEJtWDM0bFBaSXB4akNBUkQwNmpnT0FOYjhGelg1aEludW1mYmJTZnM5R29kOENjRkhXWjRyMzZZWTdrRkV6LXJ6dkk?oc=5",
-    "source": "머니투데이",
-    "date": "2026-12-23"
-   },
-   {
     "title": "‘강제 입맞춤’ 전 스페인 축구협회장, 대법원서 성폭력 유죄 확정",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XYmVTVWtGTS1oV0tRWWlTRVNEYlozNk56OVc5cE1ZcEpuX3lnWWk4TlMzcTZhVkdtdmI2S1EzeEdEU2trd1pkX2V5eTB4ZlVmdUJLc2dkQUZveHZDRUHSAWNBVV95cUxPTGpzbTBHTmxwY2pWLW03OUtoWWYwdlRfOWpEMjVXNGxWZDdvOEFpNkJzN2lkODlqclJZVDRyMkwxWVYxYzNybUZ0MlEwM3NkUlY2VXgzUDQ3MGR2OVpPenBwWVE?oc=5",
     "source": "스포츠경향",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "모레노 축구대표팀 임시 감독, 카타르전 마치면 스페인으로 귀국",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNENUdkNHQ0FrWmo4LTNiZ3lrUmp0cWtadFRsV1RSSmJrbEI4VThwNEljYVp2M3h2bnlkR2F5TU1Dd25hU2RURWt4bFVtZkNoc0hXd2U4UGZIZEnSAWBBVV95cUxQZ0xXbGx2TWVIRnVOYnNkVVVfb2xWUk1ZaG1USnJKV0x0V3FZb01rbWRZY1RicDRaUXVlU3NlTUdYZ0oyREM2Tkk1UU5WYjVrclZHVm5mcXBWTTE0OUFEX0w?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-11-17"
+   },
+   {
+    "title": "'월드컵 우승 女선수에 강제 입맞춤' 前 스페인축구협회장, 성폭력 유죄 확정...그런데 당장 축구계 복귀 가능하다?",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zcXNqck1LekwxV0VnMnNTbjBlTFZEZzg3OW9ndnZfRkxMYllBZGpySGdNczUtUjZwQjMzd1doZ1plWmloTVVrTXI0TllqVkpnQ2FRZDltWkVxdl9tX1pkbVc4bGJOdUNqUGfSAW9BVV95cUxPUGNyTjhMUzlNeGFlZ0oxM1JCR1RkWXZpOFNPd2xTdFA4dl9iUEJtWDM0bFBaSXB4akNBUkQwNmpnT0FOYjhGelg1aEludW1mYmJTZnM5R29kOENjRkhXWjRyMzZZWTdrRkV6LXJ6dkk?oc=5",
+    "source": "머니투데이",
     "date": "2026-12-23"
    },
    {
@@ -917,16 +923,10 @@
     "date": "2026-12-24"
    },
    {
-    "title": "모레노 축구대표팀 임시 감독, 카타르전 마치면 스페인으로 귀국",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BNENUdkNHQ0FrWmo4LTNiZ3lrUmp0cWtadFRsV1RSSmJrbEI4VThwNEljYVp2M3h2bnlkR2F5TU1Dd25hU2RURWt4bFVtZkNoc0hXd2U4UGZIZEnSAWBBVV95cUxQZ0xXbGx2TWVIRnVOYnNkVVVfb2xWUk1ZaG1USnJKV0x0V3FZb01rbWRZY1RicDRaUXVlU3NlTUdYZ0oyREM2Tkk1UU5WYjVrclZHVm5mcXBWTTE0OUFEX0w?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-11-17"
-   },
-   {
-    "title": "'축구계 발칵' 협회장이 女 선수 강제 키스→성폭행 혐의, 유죄 확정 공식화 \"애정표현이었는데...\" 변명 통하지 않았다",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrSkotVF9pdWE2a2tJYkhIZlpkNnRMWVNYNG5GVldyTGswV2lRZ29QZV9PcEE4bUt5Zlg4ZUxJM2JDV1d1OTNNaWFOY1RWRlU4MDUyd1R4ei16VjAtYkpPejRJTjJUSWVYRVp1SlQtcXA1V0xYZEE?oc=5",
-    "source": "스타뉴스",
-    "date": "2026-12-23"
+    "title": "친구 열받으라고 40년 레알팬 됐다…그 반항아, 스페인 흔들다",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLVXB4a2FJWi10WGpIR2tjNWNKLUxBUW42UF9IMThXYjRDUWptRFkxSFU2RnpweTh3Rlg4ZTZLOUE0ckYyQzJZZ0daRWg3eHFQa3dNQXhn?oc=5",
+    "source": "중앙일보",
+    "date": "2026-12-17"
    }
   ],
   "카보베르데": [
@@ -943,22 +943,22 @@
     "date": "2026-06-24"
    },
    {
-    "title": "'월드컵 파란' 카보 베르데 어떤 나라?…축구 왜 잘 할까",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY1lpWjN1TDY0T25FdElpQURlbTFmR1BoYzZaNkp6NGE3T0lfTlgwbllseXNuVEFCUWpVVEQwb0ZhOEFaN1dxRmlKTEV1cDBTRFZMU25rT0Y4cHBCa2Z1NUNwa0dlXzRTc1F3cg?oc=5",
-    "source": "세상을 바꾸는 시민언론 민들레",
-    "date": "2026-07-01"
-   },
-   {
     "title": "눈 실핏줄 터진 채 “선수들에 자부심”…카보베르데 감독의 기적",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5Vi1FRlRtdkdSMVRXMHFTblZSaHRhU0pWSU9rcVhCbjkzaHExellZdmpZYzhLTVIzeVNiSjQwUHcwOGFfQ3RYT2hsR0JWRVcydmM4M3hMVWV1NVFhbTBoa2c2aG1lZ0FVVGt2Rm51aE1WZVdH0gFmQVVfeXFMTzJma1lCQ09wYVVXZEROSFFrSlpjMzBsWUVtcUFKNTdDNUJLOXNnRmc0azJQRi1IaEQxVlViUE8xdzRKM0t1aVg3YXhVVkFsWWpPVjBkNklOS2ZzRFdPdUpJSEVIcFFR?oc=5",
     "source": "동아일보",
     "date": "2026-07-05"
    },
    {
-    "title": "카보베르데 보지냐, 월드컵 드림팀 ‘톱1’…팬 투표로 선정",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aeG5KRXByT2lkMmVkc0ZiX0x5ZFphMmtaTGt6XzBhanlMMnphb3JsZVFodjd2c3R0akZ2RUgyeGMzenBkd1pTZmFxSG04YnFsWHI2bGdOdDVpeENZTTQ5Mk5OTVRYQTBOZUJpTFlIR3B2OFVMTmc?oc=5",
-    "source": "한겨레",
-    "date": "2026-07-23"
+    "title": "'월드컵 파란' 카보 베르데 어떤 나라?…축구 왜 잘 할까",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RY1lpWjN1TDY0T25FdElpQURlbTFmR1BoYzZaNkp6NGE3T0lfTlgwbllseXNuVEFCUWpVVEQwb0ZhOEFaN1dxRmlKTEV1cDBTRFZMU25rT0Y4cHBCa2Z1NUNwa0dlXzRTc1F3cg?oc=5",
+    "source": "세상을 바꾸는 시민언론 민들레",
+    "date": "2026-07-01"
+   },
+   {
+    "title": "`돌풍` 일으키는 카보베르데…우루과이와 2-2 무승부",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QU2ZrUUtFY251b2lMQ0tFNGNLbW5kdUxyRHNMZjVNSWp0bWprUlJUWU1QWnpOWHNEeUFpMFQxY01UcXY1OTVQaU5UU3h1TzhCano1R1RUTXplWVVwTWpqS2ZvZ1FvMDJhVXQybUtabnZHeDE2?oc=5",
+    "source": "부산일보",
+    "date": "2026-06-22"
    }
   ],
   "사우디아라비아": [
@@ -987,10 +987,10 @@
     "date": "2026-11-13"
    },
    {
-    "title": "[오피셜] 대한민국 대표팀 21년 만에 꺾더니 운명 바뀌었다…‘경질설’ 도니스 감독, 사우디와 2030년까지 재계약 “팬들의 기대에 부응하고 싶다”",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iTTloTUt0NXQxd1pCeFQwNGt5NjFiWGFnSVFnTFFMMldaSjE1aEExWTl2OHkxVHVEb2NFMmZxeTVtOHJreE50cHZhQTRjby05V1IxakV1aUViZzlJdVcwU3o4ZWJLa3pxUGRHY2F1aGI4dGE1?oc=5",
-    "source": "인터풋볼",
-    "date": "2026-12-09"
+    "title": "손흥민·96라인 손잡았지만... 사우디에 21년 만의 충격패",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFFzeFlPcWw0QThsNFBzc0VTcGVPalZQRDl4LU5mSF9tY29ud2gzc2Qwdkt6aVh4RElIdUJrZFhyeXhsWldCMDg2UC1zZ1NoeEpVb25rUzBPSmE3NVgySHJIcTB0RkR2cklKUWpDbkhad2hVYXVtbW1OV0w3bmZYRUxheUJDREw5WngxMzU2RXI?oc=5",
+    "source": "조선일보",
+    "date": "2026-11-14"
    }
   ],
   "우루과이": [
@@ -1045,16 +1045,16 @@
     "date": "2026-09-28"
    },
    {
-    "title": "日 축구, 또또 '월드컵 4강 타령' 시작했다! 왜 이러나?…스페인·아르헨·잉글랜드·프랑스가 장난인가? 새 대표팀 디렉터 \"2030년 4강 목표\"",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xcUxGcktnU1d5anhLSVJzRlR4NXBSZ3FwM25HVnhsV1dfNEU3dzgyQ2VmMnlDM1NEaENvV2FOVDN0X1dpSE1yWi1PZy1SSEdDanJLMA?oc=5",
-    "source": "엑스포츠뉴스",
-    "date": "2026-12-24"
+    "title": "스페인 전 총리 “프랑스 축구팀에 프랑스 선수 없다” 발언 파문",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sUnNXbFY1WXhiUmhyUjVBNm80WDVXWDNFWURCSHhYb1dQZEgtYXhpWV93dVEwVFgzYVBHR19WMnJCbVNGMEJpRXZ6X0tsOTAwUE00am53?oc=5",
+    "source": "중앙일보",
+    "date": "2026-07-12"
    },
    {
-    "title": "‘레전드’ 지단, 프랑스 축구 국가대표팀 새 사령탑…“팀 승리에 모든 것 바칠 것”",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84T0FRb1gxRmY1Sk9EUGhzWUU1RG1xZldNNVc2UHdJQTQ4aU1lbWdVVmNRLVFrT09teG5CQW5YM3Z5b1FCa0dBU2RWeERjYzB4SVQ3VVl3ZjNJc0lQY1ZFWHZLbEc1QQ?oc=5",
-    "source": "KBS 뉴스",
-    "date": "2026-07-28"
+    "title": "'박지성 절친' 에브라 폭탄 발언! 프랑스 축구 레전드가 아르헨티나 두둔하고 나섰다…\"이런 위선은 이제 그만둬야 한다\"",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ERFFDNXEwVTMtVV9oMWdyS0xMZ3VzdGRFQlg3ZDdBUnEtNlRQOC1fcXRuTEZuem1hWkszaWZRdy15UjZiX2xfTGdrc0ZSNjRhYW4zTDN0RkViaWxWb0Q5WmZkSFV3SUt1b0pyaHZCYTM?oc=5",
+    "source": "SPOTV NEWS",
+    "date": "2026-12-22"
    }
   ],
   "세네갈": [
@@ -1071,12 +1071,6 @@
     "date": "2026-11-25"
    },
    {
-    "title": "세네갈, CAS 제소로 아프리카 네이션스컵 축구 우승 확정",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qTGQyenNnQjBuMG5zSVV6bURxVXBBZENRTUFhVlBiRlZfTHFtVVRRZ3ZBcnB2OGRaYVB2NE1iMWI1Z0lYSU5iT19lTnRzNnZwZmpNa09FaWxwODlaejhjQtIBeEFVX3lxTFBnMXh0ZW1NelpBTzBwZDMxLThYekpmN0JoTk5IeExBSlAxazJISUY2aWpNd1ZJTldNaWxFbWFpUDIyV1dZQjFvZTNBbmpUdmNZZ3YxUTRWaVNHVFVtWlNLZ0NwOC1PSERQM1FTb1A5ZW12SnA2OUZ2cQ?oc=5",
-    "source": "뉴시스",
-    "date": "2026-11-25"
-   },
-   {
     "title": "홍명보호 ‘3위 중 7위까지 추락’ 벼랑 끝…세네갈, 이라크 5-0 대파",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4alljbUZGUkdlMnM5RmpKUlJxNWRuVjJ6NUJfZThtVk1rRXlOQ2o2X0hLLU14SURCQ091Z3RzcWRfSFlQTml1X3BJWTJIT0h3MktqZU9yRHdpTU1SbW8wMzlMaHdzdzA0bTlZclhNMkNaZk110gFmQVVfeXFMTU1hYXYxUjJNX0dKOHNvS0pUSVVBd2Fwa1BKeVZ0ZzJYVnlDNjk2Z1ljU2VkU0p4dG9zUEROMXBXam9xNk5xRDVfNFlIcS0wMktiaTFZREFaYWx5LWVrVlVBaWNRcmVR?oc=5",
     "source": "동아일보",
@@ -1086,6 +1080,12 @@
     "title": "[공식발표] 우승→우승 박탈→다시 우승! 축구사 초유의 사태...세네갈, 8개월 만에 '챔피언 자격' 되찾았다 \"네이션스컵 결승 몰수패 취소\"",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmRJelplM2cxZzhPalQzNWFTNktKUjBRelJPXzhEN2hLVWhLM3JXc2ROZ2tiWFJDeXpIWFZWN19aT2ZkVHgxNXBGU0tZUXg1cDNmYzJ2WVNNUDZzTE5qMkMyYm5kYjd3SXAwS0l4dEF4UkQ3WEEtS0d1WEpGZkV3YW10dEVyZi1nSW9B?oc=5",
     "source": "조선일보",
+    "date": "2026-11-25"
+   },
+   {
+    "title": "세네갈, CAS 제소로 아프리카 네이션스컵 축구 우승 확정",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qTGQyenNnQjBuMG5zSVV6bURxVXBBZENRTUFhVlBiRlZfTHFtVVRRZ3ZBcnB2OGRaYVB2NE1iMWI1Z0lYSU5iT19lTnRzNnZwZmpNa09FaWxwODlaejhjQtIBeEFVX3lxTFBnMXh0ZW1NelpBTzBwZDMxLThYekpmN0JoTk5IeExBSlAxazJISUY2aWpNd1ZJTldNaWxFbWFpUDIyV1dZQjFvZTNBbmpUdmNZZ3YxUTRWaVNHVFVtWlNLZ0NwOC1PSERQM1FTb1A5ZW12SnA2OUZ2cQ?oc=5",
+    "source": "뉴시스",
     "date": "2026-11-25"
    }
   ],
@@ -1115,10 +1115,10 @@
     "date": "2026-03-09"
    },
    {
-    "title": "韓 축구, U20 아시안컵 조별리그서 북한과 격돌…이라크·태국과 C조",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NM05YX3AtOXY3eER6eENOcS1ia2RIeVBOUEpvVmkzN0NQdkdGWGdIYnk4U3djai1Tckg3SVYtTWw1UGhIX1pkajN0RldXVmV1aFRsVw?oc=5",
-    "source": "뉴스1",
-    "date": "2026-12-09"
+    "title": "사담 후세인 시대의 상처 딛고… 이라크 축구의 40년 기다림 끝났다",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HdVE2SVRNSzc0VDJUUW52YjJUb0l4VlE5b3czQWdrSGF0SU9xSUxMNkpvQmh3c0NNV3BuTlJVakpiVUNaUHNPaVpPQU1vbkVPY2dtNUEyOTBkQdIBX0FVX3lxTE1mSkZLcWp4UTFnOVBFQTNZd2tUM2FxTjJuMEY2RElkU2YxYzNiUWU3dWstM0ZiQVJaVGh3MFNRa0RYMUVrVzhJMF9DVFRoQi0xQVM0Rk0taFRfbVc3cGNB?oc=5",
+    "source": "경향신문",
+    "date": "2026-06-03"
    }
   ],
   "노르웨이": [
@@ -1155,9 +1155,21 @@
   ],
   "아르헨티나": [
    {
-    "title": "[오피셜] 한국 축구 역대급 빅매치 성사되나...아르헨티나, 2027년 아시아 투어 추진 '공식발표'",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZEVKUDJOOEw2V1Q4dktfZFVSd0o2SE5SamZpVFlxT2ljYWhCNkF1ZmhGLUFCXzloempBcUlhYldiTXJvUzJ1R2JobV9NNUhhLUxDMTRKSkhoQXh5bWh6Y2RvUENjSlI0Sjc5Y1c5MUdCZw?oc=5",
-    "source": "포포투",
+    "title": "'90분에 107억' 한국 울렸던 아르헨티나, 메시 없이 아시아 온다! 모레노호와 17년 만에 맞대결 성사되나",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBubmNVUUduZ1BJTTdVMTNxWmt2SUNyMWlsZTNsWjVhWHRUSm1kcDd0M1pxLUUyYnE3Y19vS0hmWjdaRzV2Nk9zSm9ZNGl6bXppS1ow?oc=5",
+    "source": "OSEN",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "[오피셜] 깜짝 공식발표!…\"한국 107억 내놔\" 또 그럴까→'메시 없는' 아르헨티나, 2027년 아시아투어 3G 확정 \"중국이 '판' 깔았다\"",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nY1RQZ042WnlabzI3Qm9IanRSM2wzRkV4Zk1UUldZX1ZCTmhxX2hLLU1xbXhTVzNSNWtkZFlrWEhvazlxYlp4VklUcngwQTBtamhFVHRR?oc=5",
+    "source": "네이트",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "'90분에 107억' 한국 울렸던 아르헨티나, 메시 없이 아시아 온다! 모레노호와 17년 만에 맞대결 성사되나",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xbWlqTVJpQnVQVUtKQmhEZ2oxeHhIRHpReVZIWXd6QmExTUJzNFItcUlMSXdRd3VaQjVEVTR6dEhEelBId3AtdW5reDN5d0x2aVZvaFB3Ylk0M1g2NnVEaWVDVFg1Q3lWT3fSAW9BVV95cUxQYlZRV3lKemRadjJrRmFxczU3OXRqNTFsQlFXaDVKQ0xMZk1sVEFvMEY2UEtVaUI5Rmphd0ItNGRuMUFtOS1DaG5Fb2FKMkVNWkEyeGE3VEVoWHc2REtpZm9lY2htelgtR3VIczNCVW8?oc=5",
+    "source": "머니투데이",
     "date": "2026-12-24"
    },
    {
@@ -1165,18 +1177,6 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5NEcyZDBORHE0V3E3V3hKV0xvRWdPTTg1YjV0WEV6allrS1hqdjl3SjVYaFE4TVF0NEhzZEFiLWp2aFdwV2RDTld5UDNLOTZ3RXhuZ0dKaWtpMk1fdGl6bUQ3R3I0MjZvaDJzOGVKRjBKVUpqUzZwVXpiWE9odw?oc=5",
     "source": "스포츠조선",
     "date": "2026-12-23"
-   },
-   {
-    "title": "메시 없어도 돈 될까? 아르헨티나, 2027년 아시아 투어 3경기 추진… ‘메시 노쇼’ 아픔 기억하는 중국행 유력",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xQXNuQjRDZEUwNW8wYm8xOWZQWm51UkVYTkxmSUFzSWNuYTdYME5OcFZSdXQybTdEQTVyWWtOZGxCS1RtT1dKWGo4d3I1b0dIM1gwNWVTTHkyMDJkejRVemtnYThzR1Fsa29JajNR?oc=5",
-    "source": "베스트일레븐",
-    "date": "2026-12-23"
-   },
-   {
-    "title": "[오피셜] 깜짝 공식발표!…\"한국 107억 내놔\" 또 그럴까→'메시 없는' 아르헨티나, 2027년 아시아투어 3G 확정 \"중국이 '판' 깔았다\"",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VYktSNGNzMFV2TDFhT3pGM212aEVLOUR4OUhqTlczb1h1OUpjakRrSm45SFU2ODBWRVpCdWxyX0UwT190UmJaZFVPcFdlVksyMXd3aQ?oc=5",
-    "source": "www.xportsnews.com",
-    "date": "2026-12-24"
    },
    {
     "title": "“적절한 시기였다” 메시, ‘아르헨티나 국대 은퇴 결정’에 후회 안한다",
@@ -1257,22 +1257,22 @@
     "date": "2026-06-06"
    },
    {
-    "title": "야잔의 요르단·15만 인구 퀴라소…월드컵이 처음인 나라들",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQM3VLNGhURFc3bV93Q0xIa3lZTFVNdGFiRVhCWS1LbmdPSzFLenZhQnExMnY1bWtsdWVQV1B1cGNYTHZxQ3JTb3ZITllYOWlsdHYxOQ?oc=5",
-    "source": "뉴스1",
-    "date": "2026-06-02"
-   },
-   {
     "title": "여자축구, 요르단 9-0 완파⋯3전 전승으로 U-17 아시안컵 본선행",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Qb1hCTGgtSDRiVVY4aXlEalhxS2Fwc2hEQnhIRHd6MTNjVVJkT1JqeXVpWnMzdFhJTktoS2JRY0xncU1OZVF6MFZqYlowRTVSU1JkZw?oc=5",
     "source": "이투데이",
     "date": "2026-10-12"
    },
    {
-    "title": "[오피셜] '메시와 정면 승부 현실화' FC서울의 철벽 야잔, 요르단 월드컵 30인 명단 합류",
-    "url": "https://news.google.com/rss/articles/CBMiuwhBVV95cUxPa3RBeGIxcWJzdGg0My1hcVU0Q1l1Rmd0ZmZsUmd6QnNuN0FVZVRZSzZIN2lwY2xYN2NJenR0c092Y3U1RmN6dEl2U3pmemxzQ2VpSk5idTZGNTZqWE45a09Kbkt0UkFtckl4UVVCODMxRmVjZE9LN0s5cXU2QzlaNFhPSzRidkgtMEF3TjIxMUtPSVNuUHl6UHlQRXdIejMySFdIVkoxcEs4MGszV1JfN093UE1xTEZ6dnpVdkNhME1tVWFRdzZBVmtZZm9Zd2hITUh2UTZjdVlaeHpka0dCeEJ4SVNTSTQtYlJuYnNlUExSMGR4XzhQYjRnaUxlVDlsSmw0SHZReVRDNFJIU2tzS1pDWnFNdTNvQzUwZ09HTzlSRHR2bjhXSFlfTjRBNGJEckFXTDVOdjBCWXBqMllHMjZvLWRxSkJEczYxbXp4NHFvUFFuZGRUczFmZUlyZU8zclFxeEtHQ1VxekNnekhIZ0hZR1dBVnNZd2RjQVBsbVBhUEp4ck5mYjh2Vm8yVE1uSVZYaVg2dHgyb3FyU1lRbDFWN1NZRjM3QjF4ZTNfTnZmX1cxWHFFV3E3azdwSWdqTUZINTdnS2lBNVM3TDNkM055UXRoZTdWOWpzTFd0VEdKeXo5U2l3Uy1vVXltRC1XZTRiNXlzUnVWUTdKXzNWNWVkTWNjbEFCRDZqUl9qcFFUdFd2dy0yN0h3NzZjUE1TN3BVSnFpM3BSeThYaTFyUlUzcFluWmE3T3dzeDVLMDBickl5Q0s5M1E4XzV2ZDdpMFRfQmtEVUJ2TjdMXzBheUdVNmlzQklqUmxXV1NnS25MZTI3dm1MbXh3QzFlV0hubTYwS1dVanBxeEZhZTV4Yk1rN0ZoMGhteXpCQjNtbkF0eEo3WlN3VkxfYk1CUEpNemo2NUw3T1VPOXpLd2hUQjBOVHJ5VXBjdUZucE5RaEZSWVFmay1mZnFwcGhqU0JRSXVuT0Foa1R2QXYzQ3FoZmdiR2E4aWFBOUd3RGhQSUc3bnJZNTlGMktDZnAzRmpIczhYdXhkWlVHeFFGUXJwYWV2WkZXYzVTNXFUeU1ZSlJOZlc3eWpkNFAycGhISWJJc3NMQjgyekMtLVFhTkptU2lZZlhibHNmcDV5dzFZLVUxeVZzV280czlLN3VHNUM1TFl6MmNPdkhja2J1VXZUMlhENWVQeTlHc1hpRnhlbFdVZlJMNEtZT3dfNjZMSi1SS2NFNUJLVDVacVliY2VaQ0h0c2ZnZmw3WGlWTFVFdDFwWFVPWmk4XzZHTGE0dmhpeURkcmxucFplLUZKa0FUWGV2SXJwVFVXU2NFTXJKMDAyZ2c5cERpcmU3TDNWZXh5VEVIY3pBNElSaTlJQVZMWEV5QUxwdU5qU0VtZUFMelRERWwzMjRnNnE1V2w2YV9lME40c1RZVlh0YzQ?oc=5",
-    "source": "Goal.com",
-    "date": "2026-05-18"
+    "title": "야잔의 요르단·15만 인구 퀴라소…월드컵이 처음인 나라들",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQM3VLNGhURFc3bV93Q0xIa3lZTFVNdGFiRVhCWS1LbmdPSzFLenZhQnExMnY1bWtsdWVQV1B1cGNYTHZxQ3JTb3ZITllYOWlsdHYxOQ?oc=5",
+    "source": "뉴스1",
+    "date": "2026-06-02"
+   },
+   {
+    "title": "여자 U20 축구, 요르단 2-1 제압…2연승, 사실상 8강 확정",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoUl9TWUoyVklWMFV4MG5xQmJuVE9XMkdwZC04Z0E2U3hSYy0tR203eDh1LUppSThQNzQtM0tDT0JRRzlvcW5jMEJod1BfbnFObkZVbGV6MWllYmpWZ040S3ZOWHMzM1ZSaFJ2NzluVVBJd0xi0gFmQVVfeXFMT0hodlh3RVMxSDNHZ0dRR3F0Sk5IQ1hyVWhsRC1TVDNqU281bDB1Y3l0dkVfUl9ackxGMjBOLU5jSjllS1ZjRE1ub2lHblF1ei04NV9NOWtTTXRZOXBSOFpvQWVUWFN3?oc=5",
+    "source": "동아일보",
+    "date": "2026-04-05"
    },
    {
     "title": "J로 최하위로 조별리그 탈락한 요르단, 라커룸에 남겨두고간 특별한 선물 “역사적인 여행 노력해준 분들에게 모두 ...",
@@ -1315,16 +1315,16 @@
   ],
   "콩고민주공화국": [
    {
-    "title": "‘위사 멀티골’ 콩고민주, 우즈벡 3-1 격파→‘한국, 32강 공식 탈락’",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaTNCYWtuU2lFdDREdFNISVVXY0swQU1ERzgxQndWNzdBV2RJelh1b0JjQWJZMF9jVk4xRkF6Z3B2M0FUbElpanF6UVhOMTJMQzlaVFhQejRVRzcxRE1XazJxYjJZZl9TOGQ0X3Bvd3VNQQ?oc=5",
-    "source": "스포츠동아",
-    "date": "2026-06-28"
-   },
-   {
     "title": "잉글랜드 '역사상 가장 굴욕적인 탈락' 겨우 면했다, 케인 멀티골 폭발→DR콩고에 2-1 역전승",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44ejY2aDJ2cThzZHpvZ044c2l0VmN0TlV4SW9XVWg1T1FjZXlHaFQta0tLdDhpYXMyWFdmdXpuQXRrQ0pjcVVlSDAwQ0d4OVQydzJSRXJ6dHhpb01UY2l0d09FU3hUUnFDSVHSAW9BVV95cUxOT1VUR2Y3WV9fTFdILUN4d2ZUUDd4ZVlrekd5aWpCbk9wQi1yOU41eWNDR1VXVXhWSEJhWFFyTXUtN2ROYnhsdXJZZkJ3OHl1RW9SeDBfcktDTDE5ZW5wRmZYNkVJSURoak9ITWJhUFk?oc=5",
     "source": "머니투데이",
     "date": "2026-07-02"
+   },
+   {
+    "title": "‘위사 멀티골’ 콩고민주, 우즈벡 3-1 격파→‘한국, 32강 공식 탈락’",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaTNCYWtuU2lFdDREdFNISVVXY0swQU1ERzgxQndWNzdBV2RJelh1b0JjQWJZMF9jVk4xRkF6Z3B2M0FUbElpanF6UVhOMTJMQzlaVFhQejRVRzcxRE1XazJxYjJZZl9TOGQ0X3Bvd3VNQQ?oc=5",
+    "source": "스포츠동아",
+    "date": "2026-06-28"
    },
    {
     "title": "홍명보호 32강 탈락…끝내 ‘경우의 수’도 빗나갔다 [2026 월드컵]",
@@ -1359,15 +1359,15 @@
     "date": "2026-10-04"
    },
    {
-    "title": "[포토] 파비오 칸나바로 우즈베키스탄 축구대표팀 감독",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZY2stRDJ3Si1NWnR1eFdMUk8xcW1DdFZVQ2plV0VfY0V2UFV5UjJsSnFCX25XZVRtRGJ6Z016V3RTVDFNanR5OUtIeENORTFERUpPc3NmTEZ6SW90bkRsZzBNQkRFMUg4cHlGNkx3?oc=5",
-    "source": "폴리뉴스 Polinews",
-    "date": "2026-10-06"
-   },
-   {
     "title": "유종의 미 거둔 한국 축구 국가대표팀…우즈벡에 2대0 승리",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ya09RV0NjVVBRaUZnWmNRUk1HUTk0M1M1MGNIVXFFbkpBSDgyTVNfc09hbXZ4ZkhxRG1QSFRXR0NhMzJ2TXhoT1lvRHpZb2hFOGV2cFFhRDhuMXcyZ29MSUp3?oc=5",
     "source": "매일신문",
+    "date": "2026-10-06"
+   },
+   {
+    "title": "[포토] 파비오 칸나바로 우즈베키스탄 축구대표팀 감독",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZY2stRDJ3Si1NWnR1eFdMUk8xcW1DdFZVQ2plV0VfY0V2UFV5UjJsSnFCX25XZVRtRGJ6Z016V3RTVDFNanR5OUtIeENORTFERUpPc3NmTEZ6SW90bkRsZzBNQkRFMUg4cHlGNkx3?oc=5",
+    "source": "폴리뉴스 Polinews",
     "date": "2026-10-06"
    },
    {
@@ -1429,16 +1429,16 @@
     "date": "2026-12-24"
    },
    {
-    "title": "日 축구, 또또 '월드컵 4강 타령' 시작했다! 왜 이러나?…스페인·아르헨·잉글랜드·프랑스가 장난인가? 새 대표팀 디렉터 \"2030년 4강 목표\"",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xcUxGcktnU1d5anhLSVJzRlR4NXBSZ3FwM25HVnhsV1dfNEU3dzgyQ2VmMnlDM1NEaENvV2FOVDN0X1dpSE1yWi1PZy1SSEdDanJLMA?oc=5",
-    "source": "엑스포츠뉴스",
-    "date": "2026-12-24"
-   },
-   {
     "title": "잉글랜드, 세계챔피언 스페인 3-2 제압…43경기 무패행진도 끝내",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92dFFub2ZIVkNGRV96UkpGSS1wZHFkblloUk5hclF3OEtGWmdyZnYyWVEzMXgxS2hiM2x0VS1rUWs0eTYzeGMtVEpRUDRoZ3VwU2VOaWZBQ3RRbkHSAWBBVV95cUxQNkdPZEVXdTVKWlRvc0RMYzNULXRMbm40UHl3Qm0yS2MwRlg3WEljOUh5LUFqR01DdGtNUllic2RQaEpoQlFSQmZWZ3JhTHhOS1A3d0R4Z1pZdEdQMUNsejI?oc=5",
     "source": "연합뉴스",
     "date": "2026-11-16"
+   },
+   {
+    "title": "日 축구, 또또 '월드컵 4강 타령' 시작했다! 왜 이러나?…스페인·아르헨·잉글랜드·프랑스가 장난인가? 새 대표팀 디렉터 \"2030년 4강 목표\"",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xcUxGcktnU1d5anhLSVJzRlR4NXBSZ3FwM25HVnhsV1dfNEU3dzgyQ2VmMnlDM1NEaENvV2FOVDN0X1dpSE1yWi1PZy1SSEdDanJLMA?oc=5",
+    "source": "엑스포츠뉴스",
+    "date": "2026-12-24"
    }
   ],
   "크로아티아": [
@@ -1481,12 +1481,6 @@
     "date": "2026-09-10"
    },
    {
-    "title": "아프리카 네이션스컵: 안투안 세메뇨, \"가나의 열악한 잔디, 대표팀 경기력 크게 저해\"",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kaTFwZG8zMUcyZzZCLXplSVFvYXJPT2MxNWo4UERCWF93M1czbTJPQkNPU1NsbXVFUUdLallQQm5uRmJZOEtzdFhFc0Y2SFRnX283OHoxRQ?oc=5",
-    "source": "懂球帝",
-    "date": "2026-12-23"
-   },
-   {
     "title": "가나축구협회, 월드컵 지휘할 새 사령탑에 케이로스 감독 선임",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUnY0ckJuSlA3Q2ktT2QyNUljd0p2MExqczYxV2d6LVFEWVVySUhjRXh5ZWVGVTNHSGNDc0x6enkydEV2aWJ1SG12NEVGVWtia3RaWHVsRVNyMGPSAWBBVV95cUxONjFUX2VUcl9VUjg1VmVEU3RLTmU3ZmFxQjRQbkVvT1Jhc09mdXYxRURwekVkeTV1RDJCbW9CSWVwZVFsa3IyVWYxcTh4Y2lkbWFLTE1vV3ZCaWhuLWpxc3Y?oc=5",
     "source": "연합뉴스",
@@ -1503,6 +1497,12 @@
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95Y2haLWE3cFNxY0dTNDk0RFNPUkdpOEduYWlZdlRsUl9zWkR2SG9pTGNvX0YyaWRSQkFGM05XRWhTdENsRWg1OEhLR2E4UkxDVHY3NWpKZmhYMHAyWGNVTTRKdEFaVElTMm9BUEoycnhMWHhJaVHSAXZBVV95cUxQMkhnMGJYZnpodTJXd1FvOXlfcTRsbmNJUWVLY3NNRGlEM1U1NzF2UkwzNk9MUHJWeTJ3bEUtbWhfYm1BQ3R4LV8wVHk3UlZWNFppWXdmdUxHRzNMM3RldEJEY3V1RnROamYzdnRYeHhMTF9yTmp3?oc=5",
     "source": "MBC 뉴스",
     "date": "2026-03-31"
+   },
+   {
+    "title": "'日 축구 초대형 소식 떴다' 모리야스 감독, 대표팀 떠나 말레이시아 가나…2030 월드컵 겨냥한 파격 영입설→협회장 직접 입 열었다",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FV2RzZmlYbG9Uell5RVB6TDhTTlRMcDFRUkVpMEd3TnNtRk8zQUMtSWE4c29TUGJob1JFVVJhQmN2cWdEY19UdWd4TUZ0UlZSaHJmM2FyRmlIcGl4V1RsdXEzRVp5dWR2LWx3WXVwRzA?oc=5",
+    "source": "SPOTV NEWS",
+    "date": "2026-10-14"
    }
   ],
   "파나마": [
